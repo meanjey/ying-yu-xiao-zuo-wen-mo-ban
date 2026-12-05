@@ -1,294 +1,585 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="light dark">
-<link rel="icon" href="data:,">
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
 <title>英语小作文模板</title>
 <style>
 :root{
---paper:#FFFFFF; --paper2:#F5F5F5; --card:#FFFFFF; --ink:#111111; --ink2:#595959; --line:#DDDDDD;
---shadow:0 1px 2px rgba(0,0,0,.06);
+--bg:#ffffff; --ink:#111111; --sub:#5c5c5c; --faint:#8a8a8a;
+--line:#dcdcdc; --line2:#eeeeee; --soft:#f4f4f4; --soft2:#e9e9e9;
+--tagbg:#111111; --tagink:#ffffff;
+color-scheme: light dark;
 }
-@media (prefers-color-scheme:dark){
-:root{ --paper:#0B0B0B; --paper2:#171717; --card:#131313; --ink:#F5F5F5; --ink2:#A6A6A6; --line:#333333;
---shadow:0 1px 2px rgba(0,0,0,.5);}
+@media (prefers-color-scheme: dark){
+:root{
+--bg:#0e0e0e; --ink:#f2f2f2; --sub:#b0b0b0; --faint:#7d7d7d;
+--line:#3a3a3a; --line2:#262626; --soft:#1d1d1d; --soft2:#2a2a2a;
+--tagbg:#f2f2f2; --tagink:#0e0e0e;
 }
-*{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;line-height:1.75;-webkit-font-smoothing:antialiased}
-.en{font-family:Georgia,"Times New Roman","Songti SC",serif}
-.wrap{max-width:860px;margin:0 auto;padding:0 18px 56px}
-button{min-height:44px;min-width:44px;cursor:pointer;font:inherit}
-h2,h3{font-family:"Songti SC","STSong",Georgia,serif}
-a{color:var(--ink);font-weight:700}
-/* top tabs */
-.tabbar{position:sticky;top:0;z-index:60;background:var(--paper);display:flex;gap:8px;overflow-x:auto;-webkit-overflow-scrolling:touch;padding:10px 0;border-bottom:2px solid var(--ink);scrollbar-width:none}
-.tabbar::-webkit-scrollbar{display:none}
-.tabbar button{flex:0 0 auto;min-height:44px;padding:8px 20px;border-radius:999px;border:1.5px solid var(--ink);background:var(--card);color:var(--ink);font-weight:700;font-size:15px}
-.tabbar button.on{background:var(--ink);border-color:var(--ink);color:var(--paper)}
-.page{display:none}.page.active{display:block}
-/* step progress nav */
-.stepnav{position:sticky;top:66px;z-index:55;background:var(--paper);display:flex;gap:4px;padding:8px 0;border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
-.stepnav::-webkit-scrollbar{display:none}
-.stepnav button{flex:1 0 auto;min-height:38px;padding:4px 10px;border:none;background:transparent;color:var(--ink2);font-size:13.5px;font-weight:600;border-bottom:3px solid transparent;border-radius:0}
-.stepnav button b{font-family:Georgia,serif;margin-right:4px}
-.stepnav button.on{color:var(--ink);border-bottom-color:var(--ink)}
-.steppane{display:none}.steppane.active{display:block}
-/* step head */
-.step-head{display:flex;align-items:flex-start;gap:16px;margin:26px 0 6px}
-.step-head .big{font-family:Georgia,serif;font-size:64px;line-height:.95;color:var(--ink);font-weight:700}
-.step-head h2{font-size:26px;margin:2px 0 2px;line-height:1.3}
-.step-head p{margin:0;color:var(--ink2);font-size:14px}
-/* unified content block */
-.blk{border:1px solid var(--line);border-radius:10px;padding:18px;margin:16px 0;background:var(--card);box-shadow:var(--shadow)}
-.blk h3{font-size:18px;margin:4px 0 8px}
-.blk p{font-size:14.5px;margin:6px 0}
-.note{font-size:13px;color:var(--ink2)}
-/* source tags: grayscale only */
-.tag{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.06em;padding:2px 9px;border-radius:999px;margin-bottom:8px;vertical-align:middle}
-.tag.orig{background:var(--paper2);border:1px solid var(--line);color:var(--ink2)}
-.tag.fix{background:var(--ink);border:1px solid var(--ink);color:var(--paper)}
-.tag.new{background:var(--card);border:1.5px solid var(--ink);color:var(--ink)}
-.item{margin:12px 0}
-.item .tag{margin-bottom:5px}
-/* english sentence: one unified style */
-.sent{background:var(--paper2);border:1px solid var(--line);border-radius:8px;padding:12px 46px 12px 14px;position:relative;margin:0;font-family:Georgia,"Times New Roman",serif;font-size:15.5px;line-height:1.7}
-.sent .zh{display:block;font-family:"PingFang SC",sans-serif;font-size:12.5px;color:var(--ink2);margin-top:3px;line-height:1.6}
-.sent .use{display:block;font-family:"PingFang SC",sans-serif;font-size:12.5px;color:var(--ink2);margin-top:5px;padding-top:5px;border-top:1px dashed var(--line);line-height:1.65}
-.sent .use b{color:var(--ink)}
-.copy{position:absolute;top:7px;right:7px;min-height:34px;min-width:34px;width:34px;height:34px;border-radius:6px;border:1px solid var(--line);background:var(--card);color:var(--ink2);font-size:14px;display:flex;align-items:center;justify-content:center}
-.copy.done{background:var(--ink);border-color:var(--ink);color:var(--paper)}
-.slot{color:var(--ink);font-weight:700;text-decoration:underline;text-underline-offset:3px}
-.conn{font-weight:700}
-.fill{border-bottom:2px dotted var(--ink2);padding:0 3px;color:var(--ink2)}
-/* question rows */
-.q{display:flex;gap:12px;padding:10px 0;border-bottom:1px dashed var(--line)}
-.q:last-child{border-bottom:none}
-.q .num{flex:0 0 32px;height:32px;border-radius:50%;background:var(--ink);color:var(--paper);display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-size:16px}
-.q b{font-size:15.5px}.q .arr{font-weight:700}
-.q p{margin:1px 0 0;color:var(--ink2);font-size:13.5px}
-/* step footer nav */
-.stepfoot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:22px}
-.stepfoot .hint{font-size:13px;color:var(--ink2)}
-.navbtn{min-height:48px;padding:10px 22px;border-radius:8px;border:1.5px solid var(--ink);background:var(--card);color:var(--ink);font-weight:700;font-size:15px}
-.navbtn.next{background:var(--ink);border-color:var(--ink);color:var(--paper)}
-.navbtn:disabled{opacity:.35;cursor:default}
-.gobtn{display:inline-block;min-height:44px;padding:9px 18px;border-radius:8px;border:1.5px solid var(--ink);background:var(--card);color:var(--ink);font-weight:700;font-size:14.5px;cursor:pointer}
-/* generic cards & sections for reference pages */
-.sec-head{display:flex;align-items:baseline;gap:12px;border-bottom:2px solid var(--ink);padding-bottom:8px;margin:26px 0 16px}
-.sec-head h2{font-size:22px;margin:0}
-.sec-head p{margin:0;color:var(--ink2);font-size:13px;margin-left:auto;text-align:right}
-.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px;box-shadow:var(--shadow);margin-bottom:14px}
-.card h3{font-size:18px;margin:2px 0 8px}
-.subbar{display:flex;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;padding:14px 0 2px;scrollbar-width:none}
-.subbar::-webkit-scrollbar{display:none}
-.subbar button{flex:0 0 auto;min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink2);font-weight:600;font-size:13.5px}
-.subbar button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
-.subpage{display:none}.subpage.active{display:block}
-.subpage>section{margin-top:14px}
-/* mantra */
-.mantra{background:var(--paper2);border:1.5px solid var(--ink);border-radius:10px;padding:14px 16px;font-size:15.5px;margin:12px 0;line-height:1.75}
-/* menu group heading */
-.gh{font-size:17px;margin:22px 0 2px;font-family:"Songti SC","STSong",Georgia,serif}
-.gh small{font-family:"PingFang SC",sans-serif;font-size:12.5px;color:var(--ink2);font-weight:400;margin-left:6px}
-/* tables */
-table.cmp,table.years{width:100%;border-collapse:collapse;font-size:14px}
-table.cmp th,table.years th{text-align:left;padding:10px;border-bottom:2px solid var(--ink);font-size:13px;color:var(--ink2)}
-table.cmp td,table.years td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
-table.years td.yr{font-family:Georgia,serif;font-weight:700;white-space:nowrap}
+}
+* { box-sizing: border-box;}
+body{
+margin:0; background:var(--bg); color:var(--ink);
+font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Segoe UI",sans-serif;
+font-size:16px; line-height:1.65;
+-webkit-text-size-adjust:100%;
+}
+main{ max-width:720px; margin:0 auto; padding:14px 14px 40px;}
+button{ font:inherit; cursor:pointer;}
+.en{ font-family:Georgia,"Times New Roman","Songti SC",serif;}
+
+/* 模块导航 */
+.mods{ display:grid; grid-template-columns:repeat(2,1fr); gap:8px; margin-bottom:16px;}
+@media (min-width:560px){.mods{ grid-template-columns:repeat(4,1fr);}}
+.mod{
+min-height:44px; padding:6px 2px;
+background:var(--bg); color:var(--sub);
+border:1.5px solid var(--line); border-radius:10px;
+font-size:16px; font-weight:600;
+}
+.mod[aria-selected="true"]{ background:var(--tagbg); color:var(--tagink); border-color:var(--tagbg);}
+
+section[hidden]{ display:none!important;}
+
+/* 通用卡片 */
+.card{ border:1.5px solid var(--line); border-radius:12px; padding:16px; margin-bottom:12px;}
+.card h3{ margin:0 0 8px; font-size:18px;}
+.card p{ margin:0 0 8px;}
+.card p:last-child{ margin-bottom:0;}
+.banner{
+background:var(--tagbg); color:var(--tagink);
+border-radius:12px; padding:14px 16px; margin-bottom:14px;
+font-weight:700; font-size:16px;
+}
+.banner .small{ display:block; font-weight:400; font-size:14px; opacity:.85; margin-top:2px;}
+.steptag{
+display:inline-block; background:var(--tagbg); color:var(--tagink);
+font-size:13px; font-weight:700; padding:2px 10px; border-radius:6px; margin-bottom:10px;
+}
+.graytag{
+display:inline-block; background:var(--soft2); color:var(--ink);
+font-size:13px; font-weight:700; padding:2px 10px; border-radius:6px; margin-bottom:10px;
+}
+.jump{
+min-height:40px; padding:6px 14px; margin-top:6px;
+background:var(--bg); color:var(--ink);
+border:1.5px solid var(--ink); border-radius:8px; font-weight:600; font-size:15px;
+}
+
+/* 分页器 */
+.pager{ display:flex; align-items:center; gap:10px; margin-top:16px;}
+.pager button{
+flex:1; min-height:48px;
+background:var(--bg); color:var(--ink);
+border:1.5px solid var(--ink); border-radius:10px; font-weight:700; font-size:16px;
+}
+.pager button:disabled{ opacity:.3; cursor:default;}
+.pager .pageno{ min-width:52px; text-align:center; font-weight:700; color:var(--sub); font-size:15px;}
+
+/* 审题问答行 */
+.q{ display:flex; gap:12px; padding:10px 0; border-bottom:1px dashed var(--line);}
+.q:last-child{ border-bottom:none;}
+.q .num{ flex:0 0 32px; width:32px; height:32px; border-radius:50%; background:var(--tagbg); color:var(--tagink); display:flex; align-items:center; justify-content:center; font-family:Georgia,serif; font-size:16px;}
+.q b{ font-size:15.5px;}
+.q .arr{ font-weight:700;}
+.q p{ margin:1px 0 0; color:var(--sub); font-size:13.5px;}
+
+/* 口诀 */
+.mantra{ background:var(--soft); border:1.5px solid var(--ink); border-radius:12px; padding:14px 16px; font-size:15.5px; margin:12px 0; line-height:1.75;}
+.note{ font-size:13.5px; color:var(--sub);}
+
+/* 选句分组标题 */
+.gh{ font-size:17px; margin:22px 0 10px; font-weight:800;}
+.gh small{ font-size:12.5px; color:var(--sub); font-weight:400; margin-left:6px;}
+
+/* 模板句卡 */
+.tplbar{ display:flex; align-items:center; justify-content:space-between; gap:10px; margin-bottom:14px; flex-wrap:wrap;}
+.switch{
+display:inline-flex; align-items:center; gap:10px;
+min-height:44px; padding:6px 6px 6px 14px;
+background:var(--bg); border:1.5px solid var(--line); border-radius:999px;
+font-weight:700; font-size:15px; color:var(--ink);
+}
+.switch .track{ width:46px; height:26px; border-radius:999px; background:var(--soft2); position:relative; flex:none; transition:background.15s;}
+.switch .track::after{
+content:""; position:absolute; top:3px; left:3px; width:20px; height:20px;
+border-radius:50%; background:var(--bg); border:1.5px solid var(--line); transition:left.15s;
+}
+.switch[aria-pressed="true"] .track{ background:var(--tagbg);}
+.switch[aria-pressed="true"] .track::after{ left:21px; background:var(--tagink); border-color:var(--tagink);}
+.paratabs{ display:flex; gap:8px; margin-bottom:14px; flex-wrap:wrap;}
+.paratab{
+flex:1; min-height:44px; padding:6px 4px;
+background:var(--bg); color:var(--sub);
+border:1.5px solid var(--line); border-radius:10px; font-weight:700; font-size:15px; white-space:nowrap;
+}
+.paratab[aria-selected="true"]{ background:var(--tagbg); color:var(--tagink); border-color:var(--tagbg);}
+.sent{ border:1.5px solid var(--line); border-radius:12px; padding:14px 16px; margin-bottom:12px;}
+.sent .slabel{ font-size:13px; font-weight:800; color:var(--sub); margin-bottom:6px; letter-spacing:.02em;}
+.sent .en{ font-size:17.5px; font-weight:700; line-height:1.55; margin:0 0 8px;}
+.sent .zh{ font-size:15px; color:var(--sub); margin:0; line-height:1.6;}
+.ph-inline{ display:inline-block; background:var(--tagbg); color:var(--tagink); font-weight:800; font-size:1.08em; line-height:1.35; border-radius:6px; padding:2px 8px; white-space:nowrap; vertical-align:baseline;}
+.notes{ margin-top:10px; background:var(--soft); border-radius:8px; padding:10px 12px;}
+.note-row{ display:flex; gap:8px; align-items:flex-start; font-size:14.5px; line-height:1.6; padding:3px 0;}
+.note-row .ntag{
+flex:none; background:var(--tagbg); color:var(--tagink);
+font-size:12px; font-weight:800; padding:1px 8px; border-radius:5px; margin-top:2px;
+}
+.enonly .sent .zh, .enonly .sent .notes{ display:none;}
+.enonly .sent .en{ margin-bottom:0;}
+
+/* 点词查义 */
+.taphint{ font-size:13.5px; color:var(--faint); margin:-6px 0 12px;}
+.legend{ font-size:13.5px; color:var(--sub); margin-bottom:12px;}
+.tok{ cursor:pointer; border-radius:3px; padding:0 1px; margin:0 -1px;}
+.tok.sel{ background:var(--tagbg); color:var(--tagink);}
+#defbar{
+position:fixed; left:0; right:0; bottom:0; z-index:60;
+background:#111111; color:#ffffff;
+padding:12px 52px calc(12px + env(safe-area-inset-bottom)) 16px;
+display:flex; align-items:baseline; gap:12px;
+transform:translateY(110%); transition:transform .18s ease;
+box-shadow:0 -2px 14px rgba(0,0,0,.25);
+}
+#defbar.show{ transform:translateY(0);}
+#defbar .dw{ font-family:Georgia,"Times New Roman",serif; font-weight:700; font-size:18px; flex:none;}
+#defbar .dm{ font-size:15.5px; line-height:1.5;}
+#defclose{
+position:absolute; top:6px; right:8px;
+width:40px; height:40px; border:none; border-radius:8px;
+background:transparent; color:#ffffff; font-size:24px; line-height:1;
+}
+@media (prefers-reduced-motion: reduce){ #defbar{ transition:none;} }
+
+/* 易错清单 */
+ul.check{ list-style:none; margin:0; padding:0;}
+ul.check li{ padding:10px 0 10px 32px; position:relative; border-bottom:1px dashed var(--line); font-size:14.5px;}
+ul.check li:last-child{ border:none;}
+ul.check li::before{ content:"✕"; position:absolute; left:2px; top:12px; width:20px; height:20px; border-radius:50%; background:var(--tagbg); color:var(--tagink); display:flex; align-items:center; justify-content:center; font-size:11px; font-weight:700;}
+
+/* 范文条目 */
+.sample{ display:flex; gap:14px; padding:12px 0; border-bottom:1px dashed var(--line);}
+.sample:last-child{ border:none;}
+.sample .yr{ flex:0 0 70px; font-family:Georgia,serif; font-weight:700; font-size:15px; line-height:1.4;}
+.sample b{ font-size:15.5px;}
+.sample p{ margin:2px 0 0; font-size:13.5px; color:var(--sub);}
+.pill{ display:inline-block; font-size:12px; font-weight:700; padding:1px 8px; border-radius:999px; background:var(--soft); border:1px solid var(--line);}
+
+/* 写信 / 通知对照 */
+.vs{ display:grid; grid-template-columns:1fr; gap:12px; margin-bottom:12px;}
+@media(min-width:640px){.vs{ grid-template-columns:1fr 1fr;}}
+.vs .col{ border:1.5px solid var(--line); border-radius:12px; padding:16px;}
+.vs h3{ margin:0 0 4px; font-size:18px;}
+.vs .judge{ font-size:13px; color:var(--sub); margin:0 0 10px;}
+.vs table{ width:100%; border-collapse:collapse; font-size:14px;}
+.vs td{ padding:8px 6px; border-top:1px solid var(--line2); vertical-align:top;}
+.vs td:first-child{ color:var(--sub); white-space:nowrap; width:60px; font-size:13px;}
+
+/* 对照表 / 历年表 */
+table.cmp,table.years{ width:100%; border-collapse:collapse; font-size:14px;}
+table.cmp th,table.years th{ text-align:left; padding:10px; border-bottom:2px solid var(--ink); font-size:13px; color:var(--sub);}
+table.cmp td,table.years td{ padding:10px; border-bottom:1px solid var(--line2); vertical-align:top;}
+table.years td.yr{ font-family:Georgia,serif; font-weight:700; white-space:nowrap;}
 @media(max-width:600px){
-table.cmp thead,table.years thead{display:none}
-table.cmp td,table.years td{display:block;border-bottom:none;padding:3px 10px}
-table.cmp tr,table.years tr{display:block;border-bottom:1px solid var(--line);padding:8px 0}
-table.cmp td::before,table.years td::before{content:attr(data-l);display:block;font-size:11.5px;color:var(--ink2);font-weight:700}
+table.cmp thead,table.years thead{ display:none;}
+table.cmp td,table.years td{ display:block; border-bottom:none; padding:3px 10px;}
+table.cmp tr,table.years tr{ display:block; border-bottom:1px solid var(--line2); padding:8px 0;}
+table.cmp td::before,table.years td::before{ content:attr(data-l); display:block; font-size:11.5px; color:var(--sub); font-weight:700;}
 }
-/* vs columns */
-.vs{display:grid;grid-template-columns:1fr;gap:12px}
-@media(min-width:640px){.vs{grid-template-columns:1fr 1fr}}
-.vs .col{border:1px solid var(--line);border-radius:10px;padding:16px;background:var(--card)}
-.vs h3{margin:0 0 4px;font-size:18px}.vs .judge{font-size:13px;color:var(--ink2);margin:0 0 10px}
-.vs table{width:100%;border-collapse:collapse;font-size:14px}
-.vs td{padding:8px 6px;border-top:1px solid var(--line);vertical-align:top}
-.vs td:first-child{color:var(--ink2);white-space:nowrap;width:60px;font-size:13px}
-/* samples */
-.sample{display:flex;gap:14px;padding:12px 0;border-bottom:1px dashed var(--line)}
-.sample:last-child{border:none}
-.sample .yr{flex:0 0 70px;font-family:Georgia,serif;font-weight:700;font-size:15px;line-height:1.4}
-.sample b{font-size:15.5px}.sample p{margin:2px 0 0;font-size:13.5px;color:var(--ink2)}
-.pill{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:999px;background:var(--paper2);border:1px solid var(--line)}
-/* checklist */
-ul.check{list-style:none;margin:0;padding:0}
-ul.check li{padding:10px 0 10px 32px;position:relative;border-bottom:1px dashed var(--line);font-size:14.5px}
-ul.check li:last-child{border:none}
-ul.check li::before{content:"✕";position:absolute;left:2px;top:12px;width:20px;height:20px;border-radius:50%;background:var(--ink);color:var(--paper);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700}
-/* builder */
-.builder select{width:100%;min-height:48px;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font-size:15px;margin:4px 0 12px}
-.builder label{font-size:13px;font-weight:700;color:var(--ink2)}
-#preview{white-space:pre-wrap;background:var(--paper2);border:1px solid var(--line);border-radius:10px;padding:18px;font-size:15px;line-height:1.8;min-height:200px;font-family:Georgia,serif}
-.btn{display:inline-flex;align-items:center;gap:6px;padding:10px 20px;border-radius:8px;border:none;background:var(--ink);color:var(--paper);font-weight:700;font-size:15px;min-height:48px;cursor:pointer}
-/* builder: placeholders + per-sentence notes */
-.bgrid{display:grid;grid-template-columns:1fr;gap:0 20px}
-@media(min-width:820px){.bgrid{grid-template-columns:320px 1fr}}
-.phgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px 10px;margin:2px 0 14px}
-@media(min-width:820px){.phgrid{grid-template-columns:1fr 1fr 1fr}}
-.phgrid label{font-size:12px}
-.phgrid input{width:100%;min-height:40px;padding:7px 9px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font-size:14px;margin-top:2px}
-#preview{white-space:normal}
-.bs{margin:0}
-.bs.bp{margin-top:16px}
-.bt{display:block}
-.bn{display:block;font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;font-size:12px;color:var(--ink2);line-height:1.55;margin:2px 0 9px}
-.bn b{color:var(--ink)}
-.ph{background:var(--ink);color:var(--paper);padding:0 5px;border-radius:3px;font-weight:700;white-space:nowrap;font-size:.92em}
-.fv{font-weight:700;text-decoration:underline;text-underline-offset:3px}
-footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);color:var(--ink2);font-size:13px}
-.intro{margin:22px 0 0}
-.intro h1{font-family:"Songti SC","STSong",Georgia,serif;font-size:28px;line-height:1.3;margin:0 0 6px;font-weight:900}
-.intro p{color:var(--ink2);font-size:14.5px;margin:0}
-.legend{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;align-items:center}
-.legend .tag{margin-bottom:0}
+
+/* 拼文 */
+.field{ margin-bottom:14px;}
+.field label{ display:block; font-weight:800; font-size:15px; margin-bottom:6px;}
+.field select,.field input[type="text"]{
+width:100%; padding:10px 12px; font:inherit; font-size:16px;
+border:1.5px solid var(--line); border-radius:10px; background:var(--bg); color:var(--ink);
+}
+.field select:focus,.field input:focus{ outline:2px solid var(--ink); outline-offset:1px;}
+.phgrid{ display:grid; grid-template-columns:1fr 1fr; gap:8px 10px; margin:2px 0 6px;}
+@media(min-width:640px){.phgrid{ grid-template-columns:1fr 1fr 1fr;}}
+.phgrid .field{ margin-bottom:4px;}
+.phgrid .field label{ font-size:12.5px; margin-bottom:3px;}
+.phgrid .field input{ padding:7px 9px; font-size:14px;}
+.preview{ border:1.5px solid var(--line); border-radius:12px; padding:16px; font-family:Georgia,"Times New Roman","Songti SC",serif; font-size:16.5px; line-height:1.8;}
+.bs{ margin:0;}
+.bs.bp{ margin-top:16px;}
+.bt{ display:block;}
+.bn{ display:block; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif; font-size:12.5px; color:var(--sub); line-height:1.55; margin:2px 0 9px;}
+.bn b{ color:var(--ink);}
+.ph{ background:var(--tagbg); color:var(--tagink); padding:0 5px; border-radius:3px; font-weight:700; white-space:nowrap; font-size:.92em;}
+.fv{ font-weight:700; text-decoration:underline; text-underline-offset:3px;}
+.copybtn{
+width:100%; min-height:52px; margin-top:14px;
+background:var(--tagbg); color:var(--tagink); border:none; border-radius:12px;
+font-size:17px; font-weight:800;
+}
+.copybtn:active{ opacity:.8;}
+footer{ margin-top:40px; padding-top:16px; border-top:1px solid var(--line); color:var(--sub); font-size:13px;}
 </style>
 </head>
 <body>
-<div class="wrap">
-
-<nav class="tabbar" id="tabbar" aria-label="分类">
-<button type="button" data-page="page-up" class="on">我们升级版</button>
-<button type="button" data-page="page-monkey">Monkey 原版</button>
-<button type="button" data-page="page-years">历年题型</button>
-<button type="button" data-page="page-builder">拼文练习</button>
-</nav>
-
-<!-- ============ 我们升级版（融合版）：五步分页 ============ -->
-<div class="page active" id="page-up">
-<div class="intro">
-<h1>写一篇小作文，只有五步</h1>
-<p>这一页是融合版：一套完整模板，只看这一页就能从审题写到自查，不用去别处拼。每句都标了出处，每句下面都写清用法——属于哪一元、放第几点、什么题用、哪里可换。想看老师原版原貌，去「Monkey 原版」页对照。</p>
-<div class="legend"><span class="tag orig">原版保留</span><span class="tag new">我们新补</span><span class="tag new">我们版（新）</span></div>
+<main>
+<!-- 模块导航 -->
+<div class="mods" role="tablist" aria-label="模块">
+<button class="mod" role="tab" aria-selected="true" data-mod="shenti">审题</button>
+<button class="mod" role="tab" aria-selected="false" data-mod="muban">模板</button>
+<button class="mod" role="tab" aria-selected="false" data-mod="pinwen">拼文练习</button>
+<button class="mod" role="tab" aria-selected="false" data-mod="years">历年题型</button>
 </div>
 
-<nav class="stepnav" id="stepnav" aria-label="步骤">
-<button type="button" data-step="step1" class="on"><b>01</b>审题</button>
-<button type="button" data-step="step2"><b>02</b>首段</button>
-<button type="button" data-step="step3"><b>03</b>主体</button>
-<button type="button" data-step="step4"><b>04</b>尾段</button>
-<button type="button" data-step="step5"><b>05</b>自查</button>
-</nav>
-
-<!-- STEP 1 -->
-<section class="steppane active" id="step1">
-<div class="step-head"><span class="big">01</span><div><h2>审题</h2><p>动笔前先想清三件事，30 秒搞定</p></div></div>
-
-<div class="blk">
-<span class="tag new">我们新补</span>
+<!-- ============ 审题 ============ -->
+<section id="mod-shenti">
+<div class="banner">审题只问 3 问<span class="small">动笔前先想清三件事，30 秒搞定；第二页是 Monkey 原版审题五问，对照着看。</span></div>
+<div class="pgroup" data-pager="shenti">
+<div class="ppage">
+<div class="card">
+<span class="steptag">我们新补</span>
 <h3>审题只问 3 问</h3>
 <div class="q"><div class="num">1</div><div><b>写给谁？</b> <span class="arr">→ 定抬头</span><p>不知道具体人名（客服、机构）→ <span class="en">Dear Sir or Madam,</span></p></div></div>
 <div class="q"><div class="num">2</div><div><b>两个任务点是什么？</b> <span class="arr">→ 直接抄题干动词</span><p>题干 1) 2) 列的两个动作就是全文要干的两件事，首段照抄（记得换人称：<span class="en">him → you，your → my</span>）。</p></div></div>
 <div class="q"><div class="num">3</div><div><b>要不要回信？</b> <span class="arr">→ 定尾段</span><p>投诉 / 申请 / 建议 / 邀请 / 推荐 → 要回信版；告知 / 招募 / 回复问询 → 不用回信版。</p></div></div>
 <p style="margin-top:12px"><b>写信还是通知，一句话判断：</b>题干里有 <span class="en">notice</span> 这个词 → 通知；没有 → 写信（letter 和 email 都按信写）。</p>
 </div>
-
-<div class="stepfoot"><span class="hint">审完题，开始写第一段</span><button type="button" class="navbtn next" data-goto="step2">下一步：首段 →</button></div>
+</div>
+<div class="ppage" hidden>
+<div class="card">
+<span class="graytag">Monkey 原版</span>
+<h3>审题五问</h3>
+<div class="q"><div class="num">1</div><div><b>对方是谁？</b> → 定抬头：<span class="en">Dear Xx,</span> 每词首字母大写 + 逗号</div></div>
+<div class="q"><div class="num">2</div><div><b>是不是 notice？</b> → 定第一句：有 → <span class="en">This notice is to…</span>；没有 → <span class="en">I am writing this letter to…</span></div></div>
+<div class="q"><div class="num">3</div><div><b>次要目的 + 主要目的是什么？</b> → 定首段：次要 = 感谢 / 道歉 / 祝贺等客套；主要 = 题干重点要求的事</div></div>
+<div class="q"><div class="num">4</div><div><b>主要目的实质涉及哪一元？</b> → 定主体选句：介绍 → 是什么；讲理由 → 为什么；给建议 → 怎么办</div></div>
+<div class="q"><div class="num">5</div><div><b>是否必须对方回信？</b> → 定尾段：公告 / 招募 / 回复问询不用回；建议 / 推荐 / 申请 / 投诉要回</div></div>
+</div>
+</div>
+<div class="pager">
+<button data-prev>← 上一步</button>
+<span class="pageno"></span>
+<button data-next>下一步 →</button>
+</div>
+</div>
 </section>
 
-<!-- STEP 2 -->
-<section class="steppane" id="step2">
-<div class="step-head"><span class="big">02</span><div><h2>首段</h2><p>一句话说清来意：客套（可省）+ 正事</p></div></div>
-
-<div class="blk">
-<span class="tag new">我们新补</span>
+<!-- ============ 模板 ============ -->
+<section id="mod-muban" hidden>
+<div class="paratabs" role="tablist" aria-label="模板版本">
+<button class="paratab" role="tab" aria-selected="true" data-tver="ours">我们版</button>
+<button class="paratab" role="tab" aria-selected="false" data-tver="monkey">Monkey 原版</button>
+</div>
+<div class="tplbar">
+<strong style="font-size:16px;">整篇模板 · 每句配中文翻译</strong>
+<button class="switch" id="enOnlySwitch" aria-pressed="false">只看英文<span class="track"></span></button>
+</div>
+<p class="taphint">点英文句子里的任意单词，页面底部会弹出它的意思；点空白处收起。</p>
+<p class="legend">黑底标签＝我们新补 / 我们版（新）；灰底标签＝原版保留。<b>黑底白字块</b>＝要自己填的地方；带 / 的选项词照原文选一个，不变黑块。</p>
+<div class="paratabs" role="tablist" aria-label="我们版分页" id="oursParaTabs">
+<button class="paratab" role="tab" aria-selected="true" data-opara="0">首段</button>
+<button class="paratab" role="tab" aria-selected="false" data-opara="1">主体骨架</button>
+<button class="paratab" role="tab" aria-selected="false" data-opara="2">三元选句</button>
+<button class="paratab" role="tab" aria-selected="false" data-opara="3">尾段</button>
+<button class="paratab" role="tab" aria-selected="false" data-opara="4">落款易错</button>
+</div>
+<div class="paratabs" role="tablist" aria-label="原版分页" id="monkeyParaTabs" hidden>
+<button class="paratab" role="tab" aria-selected="true" data-mpara="0">首尾段</button>
+<button class="paratab" role="tab" aria-selected="false" data-mpara="1">三元 9 句</button>
+<button class="paratab" role="tab" aria-selected="false" data-mpara="2">范文</button>
+</div>
+<div id="tplWrap">
+<!-- ===== 我们版 · 首段 ===== -->
+<div class="parapage" data-para-page="0" data-ver="ours">
+<div class="card">
+<span class="steptag">我们新补</span>
 <h3>只背 1 个句式</h3>
 <p><b>写信版：</b></p>
-<div class="item"><div class="sent">I am writing this letter to <span class="slot">[情感动作，可省]</span> and to <span class="slot">[主要动作，照抄题干]</span>.<span class="zh">没有客套就跳过情感动作，直接接主要动作</span><span class="use"><b>用法：</b>首段唯一句式｜情感动作从下面小菜单三选一，主要动作填「主要目的四选一」或照抄题干</span><button class="copy" aria-label="复制">⧉</button></div></div>
+<div class="sent">
+<div class="slabel">首段 · 写信版</div>
+<p class="en">I am writing this letter to <span class="ph-inline">情感动作（可省）</span> and to <span class="ph-inline">主要动作（照抄题干）</span>.</p>
+<p class="zh">我写这封信，是为了<span class="ph-inline">情感动作（可省）</span>，并<span class="ph-inline">主要动作（照抄题干）</span>。</p>
+<div class="notes">
+<div class="note-row"><span class="ntag">用法</span><span>首段唯一句式｜情感动作从下面小菜单三选一，主要动作填「主要目的四选一」或照抄题干</span></div>
+<div class="note-row"><span class="ntag">注意</span><span>没有客套就跳过情感动作，直接接主要动作</span></div>
+</div>
+</div>
 <p><b>通知版：</b>只换开头这一处。</p>
-<div class="item"><div class="sent">This notice is to <span class="slot">[主要动作]</span>.<span class="use"><b>用法：</b>通知首段｜只接主要动作，不接情感动作</span><button class="copy" aria-label="复制">⧉</button></div></div>
+<div class="sent">
+<div class="slabel">首段 · 通知版</div>
+<p class="en">This notice is to <span class="ph-inline">主要动作</span>.</p>
+<p class="zh">本通知是为了<span class="ph-inline">主要动作</span>。</p>
+<div class="notes">
+<div class="note-row"><span class="ntag">用法</span><span>通知首段｜只接主要动作，不接情感动作</span></div>
+</div>
+</div>
 <p><b>情感动作小菜单</b>（有才写，三选一）：<span class="en">thank you for… ／ congratulate you on… ／ apologize for…</span></p>
 </div>
-
-<div class="blk">
-<span class="tag orig">原版保留</span>
+<div class="card">
+<span class="graytag">原版保留</span>
 <h3>主要目的四选一（填进上面句式的主要动作）</h3>
-<div class="item"><div class="sent">offer you some <span class="slot">suggestions / information</span> about sth / how to do sth.<span class="zh">① 给建议 / 给信息</span><button class="copy" aria-label="复制">⧉</button></div></div>
-<div class="item"><div class="sent">extend you an invitation to do sth.<span class="zh">② 发邀请</span><button class="copy" aria-label="复制">⧉</button></div></div>
-<div class="item"><div class="sent">recommend you sth.<span class="zh">③ 推荐东西</span><button class="copy" aria-label="复制">⧉</button></div></div>
+<div class="sent">
+<div class="slabel">主要目的 ①</div>
+<p class="en">offer you some suggestions / information about <span class="ph-inline">sth</span> / how to do <span class="ph-inline">sth</span>.</p>
+<p class="zh">① 给建议 / 给信息</p>
+</div>
+<div class="sent">
+<div class="slabel">主要目的 ②</div>
+<p class="en">extend you an invitation to do <span class="ph-inline">sth</span>.</p>
+<p class="zh">② 发邀请</p>
+</div>
+<div class="sent">
+<div class="slabel">主要目的 ③</div>
+<p class="en">recommend you <span class="ph-inline">sth</span>.</p>
+<p class="zh">③ 推荐东西</p>
+</div>
 <p>④ 以上都不贴 → 直接<b>照抄题干</b>的要求，但<b>必须换人称</b>：<span class="en">him / her → you，your → my</span>。例：题干 <span class="en">thank him, give your advice</span> → 正文 <span class="en">thank you and give you my advice</span>。原样照抄 = 没过脑子，要扣分。</p>
 </div>
-
-<div class="stepfoot"><button type="button" class="navbtn" data-goto="step1">← 上一步</button><button type="button" class="navbtn next" data-goto="step3">下一步：主体 →</button></div>
-</section>
-
-<!-- STEP 3 -->
-<section class="steppane" id="step3">
-<div class="step-head"><span class="big">03</span><div><h2>主体</h2><p>骨架照背，只填 3 个空——全篇唯一要动脑的地方</p></div></div>
-
-<div class="blk">
-<span class="tag new">我们版（新）</span>
-<h3>固定骨架（整段照背）</h3>
-<div class="item"><div class="sent">As for <span class="slot">…(sth)</span>, here are a few points I would like to share with you. <span class="conn">First of all,</span> <span class="fill">论点 1</span>. <span class="conn">What's more,</span> <span class="fill">论点 2</span>. <span class="conn">In addition,</span> <span class="fill">论点 3</span>. Please see the attachment for more details.<button class="copy" aria-label="复制">⧉</button></div></div>
-<p class="note">规矩：As for 后必须接名词；三个过渡词不许换成 <span class="en">last but not least</span> 之类（它们不分主次）；过渡词后首字母小写。三坑不够用时，用 <span class="en">and</span> 在第三点里追加第四点。三个论点从下面的选句菜单里挑——按元分组，每句都标了用法。</p>
 </div>
-
-<div class="blk">
-<span class="tag new">我们新补</span>
+<!-- ===== 我们版 · 主体骨架 ===== -->
+<div class="parapage" data-para-page="1" data-ver="ours" hidden>
+<div class="card">
+<span class="steptag">我们版（新）</span>
+<h3>固定骨架（整段照背）</h3>
+<div class="sent">
+<div class="slabel">主体段骨架</div>
+<p class="en">As for <span class="ph-inline">主题（sth）</span>, here are a few points I would like to share with you. First of all, <span class="ph-inline">论点 1</span>. What's more, <span class="ph-inline">论点 2</span>. In addition, <span class="ph-inline">论点 3</span>. Please see the attachment for more details.</p>
+<p class="zh">关于<span class="ph-inline">主题</span>，我想和你分享几点。首先，<span class="ph-inline">论点 1</span>。其次，<span class="ph-inline">论点 2</span>。另外，<span class="ph-inline">论点 3</span>。更多细节请见附件。</p>
+<div class="notes">
+<div class="note-row"><span class="ntag">注意</span><span>As for 后必须接名词；三个过渡词不许换成 <span class="en">last but not least</span> 之类（它们不分主次）；过渡词后首字母小写。</span></div>
+<div class="note-row"><span class="ntag">填空</span><span>三坑不够用时，用 <span class="en">and</span> 在第三点里追加第四点。三个论点从「三元选句」页的选句菜单里挑——按元分组，每句都标了用法。</span></div>
+</div>
+</div>
+</div>
+<div class="card">
+<span class="steptag">我们新补</span>
 <h3>填空口诀</h3>
 <div class="mantra"><b>填空口诀：</b>第一个任务点填<b>前两空</b>（说透它），第二个任务点填<b>第三空</b>，<b>尾段再呼应第二个任务点</b>。</div>
-<p class="note">选句先定元：介绍某事 → 是什么组；讲理由、说感受 → 为什么组；给建议 → 怎么办组；投诉题 → 补丁组。每句的用法标注写清了放第几点，照着填就行。</p>
+<p>选句先定元：介绍某事 → 是什么组；讲理由、说感受 → 为什么组；给建议 → 怎么办组；投诉题 → 补丁组。每句的用法标注写清了放第几点，照着填就行。</p>
 </div>
-
-<h3 class="gh">是什么组<small>说明介绍 · 活动、通知、介绍类题</small></h3>
-
-<div class="item"><span class="tag new">我们版（新）</span><div class="sent">It will take place in the Main Building (next Sunday).<span class="zh">时间地点：它将于下周日在主楼举行。讲静态位置时换成 it is located in (behind) the Main Building</span><span class="use"><b>用法：</b>是什么 · 时间地点｜放第 1 点（First of all）｜活动、通知、介绍类题｜可换：地点、时间换成题目给的，如 at a rural school</span><button class="copy" aria-label="复制">⧉</button></div></div>
-
-<div class="item"><span class="tag new">我们版（新）</span><div class="sent">We will meet in the Main Building next Sunday and then go to the spot together (and please make sure you are available then).<span class="zh">集合出发版：先在主楼集合，再一起去现场——校外活动用这个；括号里是提醒对方届时有空，别删</span><span class="use"><b>用法：</b>是什么 · 集合出发｜放第 1 点｜校外活动题｜可换：集合地点、时间</span><button class="copy" aria-label="复制">⧉</button></div></div>
-
-<div class="item"><span class="tag new">我们版（新）</span><div class="sent">Our team will be there to give you all the help and guidance you need.<span class="zh">出席人物：我们的团队会到场，给你需要的一切帮助和引导</span><span class="use"><b>用法：</b>是什么 · 出席人物｜放第 2 点（What's more）｜活动类题｜可换：team 换成 teachers / volunteers / organizers（见本页下方替换表）</span><button class="copy" aria-label="复制">⧉</button></div></div>
-
-<div class="item"><span class="tag new">我们版（新）</span><div class="sent">It is better to be properly / warmly / plainly dressed for the occasion.<span class="zh">着装要求：得体 / 保暖 / 朴素——按场合三选一</span><span class="use"><b>用法：</b>是什么 · 着装要求｜放第 3 点（In addition）｜有着装要求的活动｜可换：properly / warmly / plainly 按场合三选一</span><button class="copy" aria-label="复制">⧉</button></div></div>
-
-<h3 class="gh">为什么组<small>分析利弊 · 推荐、介绍、感受类题；理由按 权威 → 群众 → 个人 排</small></h3>
-
-<div class="item"><span class="tag orig">原版保留</span><div class="sent">has an official award / qualification / recognition from the authority.<span class="zh">权威认可：官方奖项 / 资质 / 认可</span><span class="use"><b>用法：</b>为什么 · 权威认可｜放第 1 点｜推荐类题｜可换：award / qualification / recognition 三选一</span><button class="copy" aria-label="复制">⧉</button></div></div>
-
-<div class="item"><span class="tag new">我们版（新）</span><div class="sent">It has been listed as a World Cultural Heritage site by the United Nations.<span class="zh">升级说法：已被联合国列为世界文化遗产（写长城、故宫这类用这句）</span><span class="use"><b>用法：</b>为什么 · 权威认可（升级说法）｜放第 1 点｜推荐文化景点题｜一般奖项用上面那句 has an official award from the authority</span><button class="copy" aria-label="复制">⧉</button></div></div>
-
-<div class="item"><span class="tag new">我们版（新）</span><div class="sent">It is very popular with <span class="slot">[人群]</span>.<span class="zh">广受欢迎</span><span class="use"><b>用法：</b>为什么 · 群众基础｜放第 2 点（What's more）｜推荐、介绍类题｜可换：popular with 后面接人群，随题换（students / consumers / citizens…）</span><button class="copy" aria-label="复制">⧉</button></div></div>
-
-<div class="item"><span class="tag new">我们版（新）</span><div class="sent">It has drawn a lot of attention from <span class="slot">[人群]</span>.<span class="zh">关注版：引起了广泛关注</span><span class="use"><b>用法：</b>为什么 · 群众基础（关注版）｜放第 2 点（What's more）｜推荐、介绍、话题类题｜可换：from 后面接人群，随题换</span><button class="copy" aria-label="复制">⧉</button></div></div>
-
-<div class="item"><span class="tag new">我们版（新）</span><div class="sent">As for me, I really enjoy <span class="slot">[doing sth]</span>, and I believe you will enjoy it too.<span class="zh">个人喜欢（活动版）：我自己很喜欢做这件事，相信你也会喜欢</span><span class="use"><b>用法：</b>为什么 · 个人喜欢（活动版）｜放第 3 点（In addition）｜推荐、建议类题｜可换：enjoy 后接动词 -ing 形式的具体活动</span><button class="copy" aria-label="复制">⧉</button></div></div>
-
-<div class="item"><span class="tag new">我们版（新）</span><div class="sent">As for me, I am truly attracted by it.<span class="zh">个人喜欢（事物版）：我自己是真的被它吸引</span><span class="use"><b>用法：</b>为什么 · 个人喜欢（事物版）｜放第 3 点（In addition）｜推荐某个东西时用｜it 指上面推荐的事物</span><button class="copy" aria-label="复制">⧉</button></div></div>
-
-<div class="item"><span class="tag new">我们新补</span><div class="sent">I personally find it disappointing that <span class="slot">[让你失望的事]</span>.<span class="zh">负面感受：我个人觉得很失望的是……（实战自补）</span><span class="use"><b>用法：</b>为什么 · 个人感受（反面）｜放第 2 或第 3 点｜感受、投诉类题｜可换：that 后接让你失望的具体事</span><button class="copy" aria-label="复制">⧉</button></div></div>
-
-<div class="item"><span class="tag new">我们新补</span><div class="sent">I was deeply impressed by <span class="slot">[打动你的东西]</span>.<span class="zh">正面感受：……给我留下了深刻印象（实战自补）</span><span class="use"><b>用法：</b>为什么 · 个人感受（正面）｜放第 1 点｜说感受的题（如看完视频、参观之后）｜可换：by 后接打动你的东西</span><button class="copy" aria-label="复制">⧉</button></div></div>
-
-<h3 class="gh">怎么办组<small>建议意见 · 建议类题</small></h3>
-
-<div class="item"><span class="tag new">我们版（新）</span><div class="sent">The first step is to look at <span class="slot">[主题]</span> in the right way and form a correct view of it.<span class="zh">端正认识：第一步是先用对的方式看待这件事、形成正确认识</span><span class="use"><b>用法：</b>怎么办 · 端正认识｜放第 1 点｜建议类题｜可换：look at 后填题目主题</span><button class="copy" aria-label="复制">⧉</button></div></div>
-
-<div class="item"><span class="tag new">我们版（新）</span><div class="sent">You could learn from useful experience shared by others on the Internet, whether from China or abroad, from the past or the present.<span class="zh">实践经验：上网学别人分享的有用经验，古今中外都算（原版的知乎是 Monkey 最显眼的标记，新句已去掉）</span><span class="use"><b>用法：</b>怎么办 · 实践经验｜放第 2 点（What's more）｜建议类题｜相关 / 先进 / 国际 / 历史的意思揉在后半句 whether… 里，整句照抄</span><button class="copy" aria-label="复制">⧉</button></div></div>
-
-<div class="item"><span class="tag new">我们版（新）</span><div class="sent">Make a practical plan, and then carry it out step by step without delay.<span class="zh">知行合一：定一个切实可行的计划，然后一步一步马上落实</span><span class="use"><b>用法：</b>怎么办 · 知行合一｜放第 3 点（In addition）｜建议类题｜可换：plan 前加领域词，如 study plan / training plan</span><button class="copy" aria-label="复制">⧉</button></div></div>
-
-<h3 class="gh">补丁组 · 投诉<small>原版没有投诉句式，这 3 句是我们自己补的：毛病 → 影响 → 诉求，正好填三个空</small></h3>
-
-<div class="item"><span class="tag new">我们新补</span><div class="sent">it cannot be turned on at all.<span class="zh">毛病句：根本开不了机（故障说法可换）</span><span class="use"><b>用法：</b>是什么 · 毛病｜放第 1 点（First of all）｜投诉信专用｜可换：主语换成具体物品；句尾可加 although I have tried several times（试了好几次了，拉满真实感）</span><button class="copy" aria-label="复制">⧉</button></div></div>
-
-<div class="item"><span class="tag new">我们新补</span><div class="sent">it has caused me great inconvenience in my study.<span class="zh">影响句：给我造成了很大不便——比 gives me some problems 正式一档</span><span class="use"><b>用法：</b>影响｜放第 2 点（What's more）｜投诉、道歉类题｜可换：in my study 换成你的场景（in my work / in my daily life）</span><button class="copy" aria-label="复制">⧉</button></div></div>
-
-<div class="item"><span class="tag new">我们新补</span><div class="sent">I demand a replacement or a full refund.<span class="zh">诉求句：换货或全额退款——投诉信的正经诉求说法</span><span class="use"><b>用法：</b>诉求｜放第 3 点（In addition）｜投诉信｜可换：a replacement / a full refund 二选一，写死一个</span><button class="copy" aria-label="复制">⧉</button></div></div>
-
-<div class="blk">
-<span class="tag new">我们新补</span>
+<div class="card">
+<span class="steptag">我们新补</span>
 <h3>附件句方向规则</h3>
 <p><b>只有我给对方细节时才用</b>；方向反了（是我向对方要细节，如 2026 那篇）就不用，硬塞会把意思说反。整句见上面主体骨架的最后一句。</p>
-<p class="note"><b>用法：</b>主体段末尾（骨架最后一句）｜介绍、告知类，我手里有细节给对方时｜方向不对就整句删掉。</p>
+<p><b>用法：</b>主体段末尾（骨架最后一句）｜介绍、告知类，我手里有细节给对方时｜方向不对就整句删掉。</p>
 </div>
-
-<div class="blk">
-<span class="tag new">我们新补</span>
+</div>
+<!-- ===== 我们版 · 三元选句 ===== -->
+<div class="parapage" data-para-page="2" data-ver="ours" hidden>
+<h3 class="gh">是什么组<small>说明介绍 · 活动、通知、介绍类题</small></h3>
+<div class="sent">
+<div class="slabel">是什么 · 时间地点</div>
+<p class="en">It will take place in <span class="ph-inline">the Main Building</span> (<span class="ph-inline">next Sunday</span>).</p>
+<p class="zh">时间地点：它将于下周日在主楼举行。讲静态位置时换成 it is located in (behind) the Main Building</p>
+<div class="notes">
+<div class="note-row"><span class="ntag">用法</span><span>是什么 · 时间地点｜放第 1 点（First of all）｜活动、通知、介绍类题｜可换：地点、时间换成题目给的，如 at a rural school</span></div>
+</div>
+</div>
+<div class="sent">
+<div class="slabel">是什么 · 集合出发</div>
+<p class="en">We will meet in <span class="ph-inline">the Main Building</span> <span class="ph-inline">next Sunday</span> and then go to the spot together (and please make sure you are available then).</p>
+<p class="zh">集合出发版：先在主楼集合，再一起去现场——校外活动用这个；括号里是提醒对方届时有空，别删</p>
+<div class="notes">
+<div class="note-row"><span class="ntag">用法</span><span>是什么 · 集合出发｜放第 1 点｜校外活动题｜可换：集合地点、时间</span></div>
+</div>
+</div>
+<div class="sent">
+<div class="slabel">是什么 · 出席人物</div>
+<p class="en">Our team will be there to give you all the help and guidance you need.</p>
+<p class="zh">出席人物：我们的团队会到场，给你需要的一切帮助和引导</p>
+<div class="notes">
+<div class="note-row"><span class="ntag">用法</span><span>是什么 · 出席人物｜放第 2 点（What's more）｜活动类题｜可换：team 换成 teachers / volunteers / organizers（见「落款易错」页下方替换表）</span></div>
+</div>
+</div>
+<div class="sent">
+<div class="slabel">是什么 · 着装要求</div>
+<p class="en">It is better to be properly / warmly / plainly dressed for the occasion.</p>
+<p class="zh">着装要求：得体 / 保暖 / 朴素——按场合三选一</p>
+<div class="notes">
+<div class="note-row"><span class="ntag">用法</span><span>是什么 · 着装要求｜放第 3 点（In addition）｜有着装要求的活动｜可换：properly / warmly / plainly 按场合三选一</span></div>
+</div>
+</div>
+<h3 class="gh">为什么组<small>分析利弊 · 推荐、介绍、感受类题；理由按 权威 → 群众 → 个人 排</small></h3>
+<div class="sent">
+<div class="slabel">为什么 · 权威认可</div>
+<p class="en">has an official award / qualification / recognition from the authority.</p>
+<p class="zh">权威认可：官方奖项 / 资质 / 认可</p>
+<div class="notes">
+<div class="note-row"><span class="ntag">用法</span><span>为什么 · 权威认可｜放第 1 点｜推荐类题｜可换：award / qualification / recognition 三选一</span></div>
+</div>
+</div>
+<div class="sent">
+<div class="slabel">为什么 · 权威认可（升级说法）</div>
+<p class="en">It has been listed as a World Cultural Heritage site by the United Nations.</p>
+<p class="zh">升级说法：已被联合国列为世界文化遗产（写长城、故宫这类用这句）</p>
+<div class="notes">
+<div class="note-row"><span class="ntag">用法</span><span>为什么 · 权威认可（升级说法）｜放第 1 点｜推荐文化景点题｜一般奖项用上面那句 has an official award from the authority</span></div>
+</div>
+</div>
+<div class="sent">
+<div class="slabel">为什么 · 群众基础</div>
+<p class="en">It is very popular with <span class="ph-inline">人群</span>.</p>
+<p class="zh">广受欢迎</p>
+<div class="notes">
+<div class="note-row"><span class="ntag">用法</span><span>为什么 · 群众基础｜放第 2 点（What's more）｜推荐、介绍类题｜可换：popular with 后面接人群，随题换（students / consumers / citizens…）</span></div>
+</div>
+</div>
+<div class="sent">
+<div class="slabel">为什么 · 群众基础（关注版）</div>
+<p class="en">It has drawn a lot of attention from <span class="ph-inline">人群</span>.</p>
+<p class="zh">关注版：引起了广泛关注</p>
+<div class="notes">
+<div class="note-row"><span class="ntag">用法</span><span>为什么 · 群众基础（关注版）｜放第 2 点（What's more）｜推荐、介绍、话题类题｜可换：from 后面接人群，随题换</span></div>
+</div>
+</div>
+<div class="sent">
+<div class="slabel">为什么 · 个人喜欢（活动版）</div>
+<p class="en">As for me, I really enjoy <span class="ph-inline">doing sth</span>, and I believe you will enjoy it too.</p>
+<p class="zh">个人喜欢（活动版）：我自己很喜欢做这件事，相信你也会喜欢</p>
+<div class="notes">
+<div class="note-row"><span class="ntag">用法</span><span>为什么 · 个人喜欢（活动版）｜放第 3 点（In addition）｜推荐、建议类题｜可换：enjoy 后接动词 -ing 形式的具体活动</span></div>
+</div>
+</div>
+<div class="sent">
+<div class="slabel">为什么 · 个人喜欢（事物版）</div>
+<p class="en">As for me, I am truly attracted by it.</p>
+<p class="zh">个人喜欢（事物版）：我自己是真的被它吸引</p>
+<div class="notes">
+<div class="note-row"><span class="ntag">用法</span><span>为什么 · 个人喜欢（事物版）｜放第 3 点（In addition）｜推荐某个东西时用｜it 指上面推荐的事物</span></div>
+</div>
+</div>
+<div class="sent">
+<div class="slabel">为什么 · 个人感受（反面）</div>
+<p class="en">I personally find it disappointing that <span class="ph-inline">让你失望的事</span>.</p>
+<p class="zh">负面感受：我个人觉得很失望的是……（实战自补）</p>
+<div class="notes">
+<div class="note-row"><span class="ntag">用法</span><span>为什么 · 个人感受（反面）｜放第 2 或第 3 点｜感受、投诉类题｜可换：that 后接让你失望的具体事</span></div>
+</div>
+</div>
+<div class="sent">
+<div class="slabel">为什么 · 个人感受（正面）</div>
+<p class="en">I was deeply impressed by <span class="ph-inline">打动你的东西</span>.</p>
+<p class="zh">正面感受：……给我留下了深刻印象（实战自补）</p>
+<div class="notes">
+<div class="note-row"><span class="ntag">用法</span><span>为什么 · 个人感受（正面）｜放第 1 点｜说感受的题（如看完视频、参观之后）｜可换：by 后接打动你的东西</span></div>
+</div>
+</div>
+<h3 class="gh">怎么办组<small>建议意见 · 建议类题</small></h3>
+<div class="sent">
+<div class="slabel">怎么办 · 端正认识</div>
+<p class="en">The first step is to look at <span class="ph-inline">主题</span> in the right way and form a correct view of it.</p>
+<p class="zh">端正认识：第一步是先用对的方式看待这件事、形成正确认识</p>
+<div class="notes">
+<div class="note-row"><span class="ntag">用法</span><span>怎么办 · 端正认识｜放第 1 点｜建议类题｜可换：look at 后填题目主题</span></div>
+</div>
+</div>
+<div class="sent">
+<div class="slabel">怎么办 · 实践经验</div>
+<p class="en">You could learn from useful experience shared by others on the Internet, whether from China or abroad, from the past or the present.</p>
+<p class="zh">实践经验：上网学别人分享的有用经验，古今中外都算（原版的知乎是 Monkey 最显眼的标记，新句已去掉）</p>
+<div class="notes">
+<div class="note-row"><span class="ntag">用法</span><span>怎么办 · 实践经验｜放第 2 点（What's more）｜建议类题｜相关 / 先进 / 国际 / 历史的意思揉在后半句 whether… 里，整句照抄</span></div>
+</div>
+</div>
+<div class="sent">
+<div class="slabel">怎么办 · 知行合一</div>
+<p class="en">Make a practical plan, and then carry it out step by step without delay.</p>
+<p class="zh">知行合一：定一个切实可行的计划，然后一步一步马上落实</p>
+<div class="notes">
+<div class="note-row"><span class="ntag">用法</span><span>怎么办 · 知行合一｜放第 3 点（In addition）｜建议类题｜可换：plan 前加领域词，如 study plan / training plan</span></div>
+</div>
+</div>
+<h3 class="gh">补丁组 · 投诉<small>原版没有投诉句式，这 3 句是我们自己补的：毛病 → 影响 → 诉求，正好填三个空</small></h3>
+<div class="sent">
+<div class="slabel">补丁 · 毛病</div>
+<p class="en">it cannot be turned on at all.</p>
+<p class="zh">毛病句：根本开不了机（故障说法可换）</p>
+<div class="notes">
+<div class="note-row"><span class="ntag">用法</span><span>是什么 · 毛病｜放第 1 点（First of all）｜投诉信专用｜可换：主语换成具体物品；句尾可加 although I have tried several times（试了好几次了，拉满真实感）</span></div>
+</div>
+</div>
+<div class="sent">
+<div class="slabel">补丁 · 影响</div>
+<p class="en">it has caused me great inconvenience in my study.</p>
+<p class="zh">影响句：给我造成了很大不便——比 gives me some problems 正式一档</p>
+<div class="notes">
+<div class="note-row"><span class="ntag">用法</span><span>影响｜放第 2 点（What's more）｜投诉、道歉类题｜可换：in my study 换成你的场景（in my work / in my daily life）</span></div>
+</div>
+</div>
+<div class="sent">
+<div class="slabel">补丁 · 诉求</div>
+<p class="en">I demand a replacement or a full refund.</p>
+<p class="zh">诉求句：换货或全额退款——投诉信的正经诉求说法</p>
+<div class="notes">
+<div class="note-row"><span class="ntag">用法</span><span>诉求｜放第 3 点（In addition）｜投诉信｜可换：a replacement / a full refund 二选一，写死一个</span></div>
+</div>
+</div>
+</div>
+<!-- ===== 我们版 · 尾段 ===== -->
+<div class="parapage" data-para-page="3" data-ver="ours" hidden>
+<div class="card">
+<span class="steptag">我们版（新）</span>
+<h3>尾段 2 选 1 + 落款</h3>
+<p><b>① 不用回信</b>（告知 / 招募 / 回复问询）：</p>
+<div class="sent">
+<div class="slabel">尾段 · 不用回信</div>
+<p class="en">I hope the information / suggestions above will be of some help to you. If you have any other questions, please do not hesitate to contact me.</p>
+<p class="zh">希望上面的信息 / 建议对你有些帮助；还有其他问题，随时联系我</p>
+<div class="notes">
+<div class="note-row"><span class="ntag">用法</span><span>尾段｜告知、招募、回复问询类题｜可换：information / suggestions 按正文内容二选一</span></div>
+</div>
+</div>
+<p><b>② 要回信</b>（投诉 / 申请 / 建议 / 邀请 / 推荐）：</p>
+<div class="sent">
+<div class="slabel">尾段 · 要回信</div>
+<p class="en">I hope you will think carefully about my <span class="ph-inline">complaint / application / recommendation / invitation / questions</span>, and I am looking forward to hearing from you soon.</p>
+<p class="zh">希望你认真考虑我的……，期待很快收到你的回复；空里按文体填一个</p>
+<div class="notes">
+<div class="note-row"><span class="ntag">用法</span><span>尾段｜投诉、申请、建议、邀请、推荐类题｜可换：空里按文体填一个词</span></div>
+</div>
+</div>
+<p><b>落款规则：</b>写信 → <span class="en">Yours truly,</span> + 题干指定名，没指定默认 <span class="en">Li Ming</span>（Yours 只有 Y 大写）；通知 → 落<b>机构名 + 日期</b>，不署个人名。</p>
+</div>
+<div class="card">
+<span class="steptag">我们新补</span>
+<h3>尾段升级：给读者一个下一步</h3>
+<p>结尾别只写空泛的 <span class="en">an early and positive reply</span>，要<b>给读者一个具体的下一步</b>：动作 + 期限，或一个联系点。例：请 3 月 31 日前答复；有问题去 102 室 / 问前台；3 月 10 日前交简历。<b>通知类尤其要用</b>——报名截止 + 找谁报名，两样都要写死。</p>
+<p><b>用法：</b>尾段（本页）｜通知类必用，邀请、申请、招募类也用｜把「动作 + 截止时间 / 联系人 / 地点」写成一句具体的收尾，接在模板尾段句之后或替换空泛的 reply 句。</p>
+</div>
+<div class="card">
+<span class="steptag">我们新补</span>
+<h3>口气按关系分</h3>
+<p><b>写给陌生人 / 教授 / 客服（正式）：</b>多用 <span class="en">could、would</span>，而且<b>不用缩写</b>——<span class="en">cannot、do not</span> 写全，<span class="en">I would</span> 不写 <span class="en">I'd</span>。</p>
+<p><b>写给朋友（随意）：</b>可以缩写（<span class="en">can't、don't、I've</span> 都行），落款可换 <span class="en">Best wishes,</span>。</p>
+<p><b>用法：</b>全程（首段到落款）｜看审题第 1 问定的关系：陌生人、教授、客服走正式；朋友走随意。</p>
+</div>
+</div>
+<!-- ===== 我们版 · 落款与易错点 ===== -->
+<div class="parapage" data-para-page="4" data-ver="ours" hidden>
+<div class="card">
+<span class="steptag">我们新补</span>
+<h3>收尾两查</h3>
+<div class="q"><div class="num">1</div><div><b>大小写专扫</b><p>只盯专有名词、句首、抬头落款，单独扫一遍——这是实战里丢分最多的地方，内容写得再好也救不回来。</p></div></div>
+<div class="q"><div class="num">2</div><div><b>读者还会问什么？</b><p>通读一遍问自己：读者读完还要回头问我什么吗？还要问 = 漏了细节——时间 / 地点 / 找谁 / 截止，缺哪个补哪个。</p></div></div>
+</div>
+<div class="card">
+<span class="graytag">原版保留</span>
+<h3>易错清单 · 完整版（全站只此一份）</h3>
+<ul class="check">
+<li><b>suggestions 加 s，information 不加 s</b>——建议不止一条所以可数；information 不可数，永远单数。</li>
+<li><b>抬头每个词首字母大写 + 逗号</b>：<span class="en">Dear International Student Volunteer,</span> 别只大写第一个词。</li>
+<li><b>落款 Yours 只有 Y 大写</b>：<span class="en">Yours truly,</span> 后跟逗号；署名默认 <span class="en">Li Ming</span>。</li>
+<li><b>过渡词后首字母小写</b>：<span class="en">First of all, it…</span> 不要写成 <span class="en">First of all, It…</span></li>
+<li><b>过渡词不许自创</b>：别把 <span class="en">In addition</span> 换成 <span class="en">last but not least</span>，三点不分主次。</li>
+<li><b>照抄题干要换人称</b>：<span class="en">him → you，your → my</span>，原样抄 = 没审题。</li>
+<li><b>Main Building 两个词都大写</b>；放不进主楼用 <span class="en">behind / beside the Main Building</span>。</li>
+<li><b>专有名词别半截大写</b>：该大的全大；句中普通词（consideration 等）再重要也不大写。</li>
+<li><b>attachment 纸质信也能用</b>：附件可以是照片、名单、资料。</li>
+<li><b>As for 后必须跟名词</b>，别写成光秃秃的 <span class="en">As for, here are…</span></li>
+<li><b>通知别写 Dear 和 Yours truly</b>：标题 Notice 居中，结尾右下角写单位 + 日期。</li>
+</ul>
+</div>
+<div class="card">
+<span class="steptag">我们新补</span>
 <h3>填的时候换成自己的说法</h3>
 <p><b>固定不改：</b>主体段骨架、三个过渡词、首尾段公式、抬头落款格式——这些是阅卷人眼里的「结构分」，改了反而丢分。<br><b>可以换：</b>骨架里填的<b>具体名词和场景</b>——换成自己熟悉的说法，写起来顺，也不容易和别人撞模板。</p>
 <table class="cmp">
@@ -305,502 +596,887 @@ footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);color:v
 </table>
 <p style="margin-top:12px"><b>换的边界：</b>只能换名词和场景，<b>句式结构一个词都不动</b>。能把 <span class="en">plan</span> 换成 <span class="en">study plan</span>，但不能改写 <span class="en">Make a practical plan, and then carry it out step by step…</span> 的句式——那就不是模板了。</p>
 </div>
-
-<div class="stepfoot"><button type="button" class="navbtn" data-goto="step2">← 上一步</button><button type="button" class="navbtn next" data-goto="step4">下一步：尾段 →</button></div>
-</section>
-
-<!-- STEP 4 -->
-<section class="steppane" id="step4">
-<div class="step-head"><span class="big">04</span><div><h2>尾段</h2><p>先按要不要回信二选一，再想想能不能升级</p></div></div>
-
-<div class="blk">
-<span class="tag new">我们版（新）</span>
+</div>
+<!-- ===== Monkey 原版 · 首尾段 ===== -->
+<div class="parapage" data-para-page="0" data-ver="monkey" hidden>
+<div class="card">
+<span class="graytag">Monkey 原版</span>
+<h3>首段公式 + 主要目的四选一</h3>
+<p><span class="en">Dear Xx,</span><br><span class="en">I am writing this letter to</span> ＋ 次要目的（客套）＋ <span class="en">and to</span> ＋ 主要目的（正事）。通知版把第一句换成 <span class="en">This notice is to…</span>，其余不变。</p>
+<p style="margin-top:10px"><b>主要目的四选一：</b></p>
+<div class="sent">
+<div class="slabel">主要目的 ①</div>
+<p class="en">offer you some suggestions / information about <span class="ph-inline">sth</span> / how to do <span class="ph-inline">sth</span>.</p>
+<p class="zh">① 给建议 / 给信息</p>
+</div>
+<div class="sent">
+<div class="slabel">主要目的 ②</div>
+<p class="en">extend you an invitation to do <span class="ph-inline">sth</span>.</p>
+<p class="zh">② 发邀请</p>
+</div>
+<div class="sent">
+<div class="slabel">主要目的 ③</div>
+<p class="en">recommend you <span class="ph-inline">sth</span>.</p>
+<p class="zh">③ 推荐东西</p>
+</div>
+<p>④ 以上都不贴 → 直接<b>照抄题干</b>的要求，但<b>必须换人称</b>：<span class="en">him / her → you，your → my</span>。例：题干 <span class="en">thank him, give your advice</span> → 正文 <span class="en">thank you and give you my advice</span>。原样照抄 = 没过脑子，要扣分。</p>
+</div>
+<div class="card">
+<span class="graytag">Monkey 原版</span>
+<h3>主体骨架（28 词，整段照背）</h3>
+<div class="sent">
+<div class="slabel">主体段骨架</div>
+<p class="en">Regarding <span class="ph-inline">sth</span>, there are several points I would mostly like to mention. First of all, <span class="ph-inline">论点 1</span>. What's more, <span class="ph-inline">论点 2</span>. In addition, <span class="ph-inline">论点 3</span>. For more details, you could refer to the attachment below.</p>
+<p class="zh">关于<span class="ph-inline">sth</span>，有几点我特别想提。首先，<span class="ph-inline">论点 1</span>。其次，<span class="ph-inline">论点 2</span>。另外，<span class="ph-inline">论点 3</span>。更多细节，你可以看下面的附件。</p>
+<div class="notes">
+<div class="note-row"><span class="ntag">注意</span><span>Regarding 后必须接名词；三个过渡词不许换成 <span class="en">last but not least</span> 之类（它们不分主次）；过渡词后首字母小写；<span class="en">mostly</span> 别丢（四篇范文原文都带）。</span></div>
+<div class="note-row"><span class="ntag">填空</span><span>三坑不够用时，用 <span class="en">and</span> 在第三点里追加第四点。论点从三元 9 句里挑。</span></div>
+</div>
+</div>
+<p style="margin-top:10px"><button type="button" class="jump" data-goto-mpara="1">去看三元 9 句 →</button></p>
+</div>
+<div class="card">
+<span class="graytag">Monkey 原版</span>
 <h3>尾段 2 选 1 + 落款</h3>
 <p><b>① 不用回信</b>（告知 / 招募 / 回复问询）：</p>
-<div class="item"><div class="sent">I hope the information / suggestions above will be of some help to you. If you have any other questions, please do not hesitate to contact me.<span class="zh">希望上面的信息 / 建议对你有些帮助；还有其他问题，随时联系我</span><span class="use"><b>用法：</b>尾段｜告知、招募、回复问询类题｜可换：information / suggestions 按正文内容二选一</span><button class="copy" aria-label="复制">⧉</button></div></div>
+<div class="sent">
+<div class="slabel">尾段 · 不用回信</div>
+<p class="en">I would be glad if you found the information / suggestions mentioned above helpful. Should you have any further questions, please feel free to contact me.</p>
+<p class="zh">提信息用 information，建议用 suggestions；found 是虚拟语气，写 find 也不扣分</p>
+</div>
 <p><b>② 要回信</b>（投诉 / 申请 / 建议 / 邀请 / 推荐）：</p>
-<div class="item"><div class="sent">I hope you will think carefully about my <span class="slot">complaint / application / recommendation / invitation / questions</span>, and I am looking forward to hearing from you soon.<span class="zh">希望你认真考虑我的……，期待很快收到你的回复；空里按文体填一个</span><span class="use"><b>用法：</b>尾段｜投诉、申请、建议、邀请、推荐类题｜可换：空里按文体填一个词</span><button class="copy" aria-label="复制">⧉</button></div></div>
+<div class="sent">
+<div class="slabel">尾段 · 要回信</div>
+<p class="en">I would appreciate it if you could take my <span class="ph-inline">complaint / application / recommendation / invitation / questions</span> into serious consideration. And I would be much obliged to you for an early and positive reply.</p>
+<p class="zh">空里按文体填一个</p>
+</div>
 <p><b>落款规则：</b>写信 → <span class="en">Yours truly,</span> + 题干指定名，没指定默认 <span class="en">Li Ming</span>（Yours 只有 Y 大写）；通知 → 落<b>机构名 + 日期</b>，不署个人名。</p>
 </div>
-
-<div class="blk">
-<span class="tag new">我们新补</span>
-<h3>尾段升级：给读者一个下一步</h3>
-<p>结尾别只写空泛的 <span class="en">an early and positive reply</span>，要<b>给读者一个具体的下一步</b>：动作 + 期限，或一个联系点。例：请 3 月 31 日前答复；有问题去 102 室 / 问前台；3 月 10 日前交简历。<b>通知类尤其要用</b>——报名截止 + 找谁报名，两样都要写死。</p>
-<p class="note"><b>用法：</b>尾段（本步）｜通知类必用，邀请、申请、招募类也用｜把「动作 + 截止时间 / 联系人 / 地点」写成一句具体的收尾，接在模板尾段句之后或替换空泛的 reply 句。</p>
+<div class="card"><b>判断方法只有一条：</b>看题干里有没有 <span class="en">notice</span> 这个词。有 = 通知；没有 = 写信（letter / email 都按信写）。正文骨架两边完全共用，只差头尾。</div>
+<div class="vs">
+<div class="col">
+<h3>写信 Letter / Email</h3><p class="judge">题干没有 notice 时，一律按信写</p>
+<table>
+<tr><td>抬头</td><td><span class="en">Dear Xx,</span> 每词首字母大写 + 逗号</td></tr>
+<tr><td>首句</td><td><span class="en">I am writing this letter to…</span></td></tr>
+<tr><td>正文</td><td>主体段骨架 + 三元 9 句，与通知完全共用</td></tr>
+<tr><td>尾段</td><td>按「要不要回信」二选一</td></tr>
+<tr><td>落款</td><td><span class="en">Yours truly,<br>Li Ming</span>（右对齐）</td></tr>
+</table>
 </div>
-
-<div class="blk">
-<span class="tag new">我们新补</span>
-<h3>口气按关系分</h3>
-<p><b>写给陌生人 / 教授 / 客服（正式）：</b>多用 <span class="en">could、would</span>，而且<b>不用缩写</b>——<span class="en">cannot、do not</span> 写全，<span class="en">I would</span> 不写 <span class="en">I'd</span>。</p>
-<p><b>写给朋友（随意）：</b>可以缩写（<span class="en">can't、don't、I've</span> 都行），落款可换 <span class="en">Best wishes,</span>。</p>
-<p class="note"><b>用法：</b>全程（首段到落款）｜看审题第 1 问定的关系：陌生人、教授、客服走正式；朋友走随意。</p>
+<div class="col">
+<h3>通知 Notice</h3><p class="judge">题干出现 notice 时才是通知</p>
+<table>
+<tr><td>标题</td><td>顶部居中大标题：<span class="en">Notice</span></td></tr>
+<tr><td>抬头</td><td>没有 Dear，直接进正文</td></tr>
+<tr><td>首句</td><td><span class="en">This notice is to…</span></td></tr>
+<tr><td>正文</td><td>主体段骨架 + 三元 9 句，与写信完全共用</td></tr>
+<tr><td>尾段</td><td>多用尾段①变体，或直接收尾</td></tr>
+<tr><td>落款</td><td>右下角：发通知的单位 + 日期<br><span class="en">Students' Union<br>June 15, 2024</span>（日期按题干）</td></tr>
+</table>
 </div>
-
-<div class="stepfoot"><button type="button" class="navbtn" data-goto="step3">← 上一步</button><button type="button" class="navbtn next" data-goto="step5">下一步：自查 →</button></div>
+</div>
+<div class="card">
+<span class="graytag">Monkey 原版</span>
+<h3>模板细则</h3>
+<p><b>首段：</b>次要目的只有感谢 / 道歉 / 祝贺这类纯情感目的，题干没有就跳过。主要目的四选一都不贴时照抄题干，<b>必须换人称</b>（him → you，your → my）。</p>
+<p><b>主体：</b>Regarding 后面必须接名词，别写成光秃秃的 <span class="en">Regarding, there are…</span>；<span class="en">Main Building</span> 两个词都大写，放不进主楼用 <span class="en">behind / beside the Main Building</span>。</p>
+<p><b>附件句：</b>任何文体都能写，附件可以是照片、名单、资料。</p>
+<p><b>词数：</b>全文约 100 词，固定骨架约占 50+ 词，真正要填的只有主体段 3 个论点。得分核心是<b>切题</b>，不是辞藻。</p>
+<p style="margin-top:10px">易错清单全站只放一份，在我们版的「落款易错」页里：<button type="button" class="jump" data-goto-check="1">去看易错清单 →</button></p>
+</div>
+</div>
+<!-- ===== Monkey 原版 · 三元 9 句 ===== -->
+<div class="parapage" data-para-page="1" data-ver="monkey" hidden>
+<div class="card">
+<span class="graytag">Monkey 原版</span>
+<h3>三分归元：先定元，再选句</h3>
+<p>主要目的实质涉及哪一元，主体就从哪一元选句：<b>介绍某事 → 是什么</b>（说明介绍）；<b>讲理由 → 为什么</b>（分析利弊）；<b>给建议 → 怎么办</b>（建议意见）。每一元固定 3 句，一共 9 句，就是下面这些。</p>
+</div>
+<div class="card">
+<span class="graytag">Monkey 原版</span>
+<h3>① 是什么 · 说明介绍</h3>
+<div class="sent">
+<div class="slabel">是什么 · 时间地点</div>
+<p class="en">it will be held / it is located in (behind) <span class="ph-inline">the Main Building</span> (<span class="ph-inline">next Sunday</span>).</p>
+<p class="zh">时间地点：它将于下周日在主楼举行 / 位于主楼（后面）。地点可替换，如 at a rural school</p>
+</div>
+<div class="sent">
+<div class="slabel">是什么 · 集合出发</div>
+<p class="en">we will gather in <span class="ph-inline">the Main Building</span> <span class="ph-inline">next Sunday</span> and set off to the spot (and please make sure you are available then).</p>
+<p class="zh">集合出发版：校外活动用这个</p>
+</div>
+<div class="sent">
+<div class="slabel">是什么 · 出席人物</div>
+<p class="en">our staff will be there to provide you with necessary orientation / guidance.</p>
+<p class="zh">出席人物：工作人员届时提供必要的培训、介绍、引导</p>
+</div>
+<div class="sent">
+<div class="slabel">是什么 · 着装要求</div>
+<p class="en">it is highly recommended to be properly / warmly / plainly dressed for the occasion.</p>
+<p class="zh">着装要求：得体 / 保暖 / 朴素——按场合三选一</p>
+</div>
+</div>
+<div class="card">
+<span class="graytag">Monkey 原版</span>
+<h3>② 为什么 · 分析利弊</h3>
+<div class="sent">
+<div class="slabel">为什么 · 权威认可</div>
+<p class="en">has an official award / qualification / recognition from the authority.</p>
+<p class="zh">权威认可：官方奖项 / 资质 / 认可</p>
+</div>
+<div class="sent">
+<div class="slabel">为什么 · 权威认可（升级说法）</div>
+<p class="en">is awarded with the title of Material / Intangible Cultural Heritage from the United Nations.</p>
+<p class="zh">升级说法：被联合国授予物质 / 非物质文化遗产称号（推长城、故宫时用）</p>
+</div>
+<div class="sent">
+<div class="slabel">为什么 · 群众基础</div>
+<p class="en">enjoys a widespread popularity / a widespread reputation / a widespread concern among students / people / consumers.</p>
+<p class="zh">群众基础：在学生 / 人们 / 消费者中广受欢迎、有广泛声誉、引起广泛关注</p>
+</div>
+<div class="sent">
+<div class="slabel">为什么 · 个人喜欢</div>
+<p class="en">I personally find it attractive / interesting / beneficial / necessary (to do <span class="ph-inline">sth</span>).</p>
+<p class="zh">个人喜欢：it 是形式宾语，如 find it interesting to climb the Great Wall</p>
+</div>
+</div>
+<div class="card">
+<span class="graytag">Monkey 原版</span>
+<h3>③ 怎么办 · 建议意见</h3>
+<div class="sent">
+<div class="slabel">怎么办 · 端正认识</div>
+<p class="en">It's advisable to put things into perspective and establish a correct value about <span class="ph-inline">sth</span> primarily.</p>
+<p class="zh">端正认识：先摆正心态、建立正确价值观</p>
+</div>
+<div class="sent">
+<div class="slabel">怎么办 · 实践经验</div>
+<p class="en">you could look for relevant / advanced / international / historical experience in this aspect on Zhihu Community.</p>
+<p class="zh">实践经验：去知乎找现成经验（范文里 experience 可用复数 experiences）</p>
+</div>
+<div class="sent">
+<div class="slabel">怎么办 · 知行合一</div>
+<p class="en">a practical and reasonable plan should be promptly carried out and remain high on your agenda.</p>
+<p class="zh">知行合一：制定合理可行的计划并优先执行</p>
+</div>
+<p>选句口诀：纯题 = 同一元三句全上；杂糅题 = 跨元混填。推荐题没思路时，理由永远按<b>权威 → 群众 → 个人</b>排。</p>
+</div>
+</div>
+<!-- ===== Monkey 原版 · 范文 ===== -->
+<div class="parapage" data-para-page="2" data-ver="monkey" hidden>
+<div class="card">
+<span class="graytag">Monkey 原版 · 范文</span>
+<h3>四篇真题范文，一句话拆清套法</h3>
+<div class="sample"><div class="yr">2019<br>英一</div><div><b>支教项目回复问询</b> <span class="pill">纯 · 是什么</span><p>主要目的照抄题干（answer your inquiry…）；主体 = 时间地点（held at a rural school）+ 工作人员 orientation + 着装 properly；不需要回信 → 尾段①。全文约 113 词。</p></div></div>
+<div class="sample"><div class="yr">2017<br>英一</div><div><b>给 Professor Cook 推荐景点</b> <span class="pill">纯 · 为什么</span><p>只推一个长城、把理由写足，不报菜名。主体 = 权威（official award from the United Nations）+ 群众（popularity among Chinese people）+ 个人（find it interesting to climb the Great Wall）。</p></div></div>
+<div class="sample"><div class="yr">2016<br>英二</div><div><b>回复 Jack：感谢 + 翻译建议</b> <span class="pill">纯 · 怎么办</span><p>次要目的 thank you（题干 him 已换人称）+ 主要目的 give you my advice on translation；主体三句全用怎么办，第三点范文里也用 What's more，且写的是 study plan、experiences 复数。</p></div></div>
+<div class="sample"><div class="yr">2019<br>英二</div><div><b>给 Professor Smith 筹划辩论会</b> <span class="pill">杂糅 · 为什么×2 + 是什么</span><p>两个主要目的并列照抄题干；主体 = 推荐主题 Didi Taxi（群众关注 + 个人觉得有吸引力）+ 活动安排（held at the Main Building + 工作人员，用 and 拼进第三点）。</p></div></div>
+<p class="note" style="margin-top:10px"><b>杂糅题规律：</b>同一道题跨了两元就是杂糅题。不慌——三坑按需跨元混填即可，这正是三分归元法比「按类型背模板」强的地方。范文里引用的句子都是片段，原句看这里：</p>
+<p style="margin-top:8px"><button type="button" class="jump" data-goto-mpara="1">去看三元 9 句原句 →</button></p>
+</div>
+</div>
+</div>
+<div class="pager">
+<button id="tplPrev">← 上一页</button>
+<span class="pageno" id="tplNo">1 / 5</span>
+<button id="tplNext">下一页 →</button>
+</div>
 </section>
-
-<!-- STEP 5 -->
-<section class="steppane" id="step5">
-<div class="step-head"><span class="big">05</span><div><h2>自查</h2><p>交卷前固定动作：先做两查，再扫易错清单</p></div></div>
-
-<div class="blk">
-<span class="tag new">我们新补</span>
-<h3>收尾两查</h3>
-<div class="q"><div class="num">1</div><div><b>大小写专扫</b><p>只盯专有名词、句首、抬头落款，单独扫一遍——这是实战里丢分最多的地方，内容写得再好也救不回来。</p></div></div>
-<div class="q"><div class="num">2</div><div><b>读者还会问什么？</b><p>通读一遍问自己：读者读完还要回头问我什么吗？还要问 = 漏了细节——时间 / 地点 / 找谁 / 截止，缺哪个补哪个。</p></div></div>
-</div>
-
-<div class="blk">
-<span class="tag orig">原版保留</span>
-<h3>易错清单 · 完整版（全站只此一份）</h3>
-<ul class="check">
-<li><b>suggestions 加 s，information 不加 s</b>——建议不止一条所以可数；information 不可数，永远单数。</li>
-<li><b>抬头每个词首字母大写 + 逗号</b>：<span class="en">Dear International Student Volunteer,</span> 别只大写第一个词。</li>
-<li><b>落款 Yours 只有 Y 大写</b>：<span class="en">Yours truly,</span> 后跟逗号；署名默认 <span class="en">Li Ming</span>。</li>
-<li><b>过渡词后首字母小写</b>：<span class="en">First of all, it…</span> 不要写成 <span class="en">First of all, It…</span></li>
-<li><b>过渡词不许自创</b>：别把 <span class="en">In addition</span> 换成 <span class="en">last but not least</span>，三点不分主次。</li>
-<li><b>照抄题干要换人称</b>：<span class="en">him → you，your → my</span>，原样抄 = 没审题。</li>
-<li><b>Main Building 两个词都大写</b>；放不进主楼用 <span class="en">behind / beside the Main Building</span>。</li>
-<li><b>专有名词别半截大写</b>：该大的全大；句中普通词（consideration 等）再重要也不大写。</li>
-<li><b>attachment 纸质信也能用</b>：附件可以是照片、名单、资料。</li>
-<li><b>As for 后必须跟名词</b>，别写成光秃秃的 <span class="en">As for, here are…</span></li>
-<li><b>通知别写 Dear 和 Yours truly</b>：标题 Notice 居中，结尾右下角写单位 + 日期。</li>
-</ul>
-</div>
-
-<div class="stepfoot"><button type="button" class="navbtn" data-goto="step4">← 上一步</button><span class="hint">两查都过，就可以交卷了 ✓</span></div>
-</section>
-</div>
-
-<!-- ============ Monkey 原版 ============ -->
-<div class="page" id="page-monkey">
-  <div class="sec-head"><h2>Monkey 原版</h2><p>只放老师原版<br>对照查阅用</p></div>
-  <div class="subbar" data-subbar="monkey">
-    <button type="button" data-sub="mk-exam" class="on">审题</button>
-    <button type="button" data-sub="mk-nine">三元 9 句</button>
-    <button type="button" data-sub="mk-frame">首尾段</button>
-    <button type="button" data-sub="mk-samples">范文</button>
-  </div>
-
-  <div class="subpage active" id="mk-exam">
-    <div class="blk">
-      <span class="tag orig">Monkey 原版</span>
-      <h3>审题五问</h3>
-      <div class="q"><div class="num">1</div><div><b>对方是谁？</b> → 定抬头：<span class="en">Dear Xx,</span> 每词首字母大写 + 逗号</div></div>
-      <div class="q"><div class="num">2</div><div><b>是不是 notice？</b> → 定第一句：有 → <span class="en">This notice is to…</span>；没有 → <span class="en">I am writing this letter to…</span></div></div>
-      <div class="q"><div class="num">3</div><div><b>次要目的 + 主要目的是什么？</b> → 定首段：次要 = 感谢 / 道歉 / 祝贺等客套；主要 = 题干重点要求的事</div></div>
-      <div class="q"><div class="num">4</div><div><b>主要目的实质涉及哪一元？</b> → 定主体选句：介绍 → 是什么；讲理由 → 为什么；给建议 → 怎么办</div></div>
-      <div class="q"><div class="num">5</div><div><b>是否必须对方回信？</b> → 定尾段：公告 / 招募 / 回复问询不用回；建议 / 推荐 / 申请 / 投诉要回</div></div>
-    </div>
-  </div>
-
-  <div class="subpage" id="mk-nine">
-    <div class="blk">
-      <span class="tag orig">Monkey 原版</span>
-      <h3>三分归元：先定元，再选句</h3>
-      <p>主要目的实质涉及哪一元，主体就从哪一元选句：<b>介绍某事 → 是什么</b>（说明介绍）；<b>讲理由 → 为什么</b>（分析利弊）；<b>给建议 → 怎么办</b>（建议意见）。每一元固定 3 句，一共 9 句，就是下面这些。</p>
-    </div>
-    <div class="blk">
-      <span class="tag orig">Monkey 原版</span>
-      <h3>① 是什么 · 说明介绍</h3>
-      <div class="item"><div class="sent">it will be held / it is located in (behind) the Main Building (next Sunday).<span class="zh">时间地点：它将于下周日在主楼举行 / 位于主楼（后面）。地点可替换，如 at a rural school</span><button class="copy" aria-label="复制">⧉</button></div></div>
-      <div class="item"><div class="sent">we will gather in the Main Building next Sunday and set off to the spot (and please make sure you are available then).<span class="zh">集合出发版：校外活动用这个</span><button class="copy" aria-label="复制">⧉</button></div></div>
-      <div class="item"><div class="sent">our staff will be there to provide you with necessary orientation / guidance.<span class="zh">出席人物：工作人员届时提供必要的培训、介绍、引导</span><button class="copy" aria-label="复制">⧉</button></div></div>
-      <div class="item"><div class="sent">it is highly recommended to be properly / warmly / plainly dressed for the occasion.<span class="zh">着装要求：得体 / 保暖 / 朴素——按场合三选一</span><button class="copy" aria-label="复制">⧉</button></div></div>
-    </div>
-    <div class="blk">
-      <span class="tag orig">Monkey 原版</span>
-      <h3>② 为什么 · 分析利弊</h3>
-      <div class="item"><div class="sent">has an official award / qualification / recognition from the authority.<span class="zh">权威认可：官方奖项 / 资质 / 认可</span><button class="copy" aria-label="复制">⧉</button></div></div>
-      <div class="item"><div class="sent">is awarded with the title of Material / Intangible Cultural Heritage from the United Nations.<span class="zh">升级说法：被联合国授予物质 / 非物质文化遗产称号（推长城、故宫时用）</span><button class="copy" aria-label="复制">⧉</button></div></div>
-      <div class="item"><div class="sent">enjoys a widespread popularity / a widespread reputation / a widespread concern among students / people / consumers.<span class="zh">群众基础：在学生 / 人们 / 消费者中广受欢迎、有广泛声誉、引起广泛关注</span><button class="copy" aria-label="复制">⧉</button></div></div>
-      <div class="item"><div class="sent">I personally find it attractive / interesting / beneficial / necessary (to do sth).<span class="zh">个人喜欢：it 是形式宾语，如 find it interesting to climb the Great Wall</span><button class="copy" aria-label="复制">⧉</button></div></div>
-    </div>
-    <div class="blk">
-      <span class="tag orig">Monkey 原版</span>
-      <h3>③ 怎么办 · 建议意见</h3>
-      <div class="item"><div class="sent">It's advisable to put things into perspective and establish a correct value about sth primarily.<span class="zh">端正认识：先摆正心态、建立正确价值观</span><button class="copy" aria-label="复制">⧉</button></div></div>
-      <div class="item"><div class="sent">you could look for relevant / advanced / international / historical experience in this aspect on Zhihu Community.<span class="zh">实践经验：去知乎找现成经验（范文里 experience 可用复数 experiences）</span><button class="copy" aria-label="复制">⧉</button></div></div>
-      <div class="item"><div class="sent">a practical and reasonable plan should be promptly carried out and remain high on your agenda.<span class="zh">知行合一：制定合理可行的计划并优先执行</span><button class="copy" aria-label="复制">⧉</button></div></div>
-      <p class="note">选句口诀：纯题 = 同一元三句全上；杂糅题 = 跨元混填。推荐题没思路时，理由永远按<b>权威 → 群众 → 个人</b>排。</p>
-    </div>
-  </div>
-
-  <div class="subpage" id="mk-frame">
-    <div class="blk">
-      <span class="tag orig">Monkey 原版</span>
-      <h3>首段公式 + 主要目的四选一</h3>
-      <p><span class="en">Dear Xx,</span><br><span class="en">I am writing this letter to</span> ＋ 次要目的（客套）＋ <span class="en">and to</span> ＋ 主要目的（正事）。通知版把第一句换成 <span class="en">This notice is to…</span>，其余不变。</p>
-      <p style="margin-top:10px"><b>主要目的四选一：</b></p>
-      <div class="item"><div class="sent">offer you some <span class="slot">suggestions / information</span> about sth / how to do sth.<span class="zh">① 给建议 / 给信息</span><button class="copy" aria-label="复制">⧉</button></div></div>
-      <div class="item"><div class="sent">extend you an invitation to do sth.<span class="zh">② 发邀请</span><button class="copy" aria-label="复制">⧉</button></div></div>
-      <div class="item"><div class="sent">recommend you sth.<span class="zh">③ 推荐东西</span><button class="copy" aria-label="复制">⧉</button></div></div>
-      <p>④ 以上都不贴 → 直接<b>照抄题干</b>的要求，但<b>必须换人称</b>：<span class="en">him / her → you，your → my</span>。例：题干 <span class="en">thank him, give your advice</span> → 正文 <span class="en">thank you and give you my advice</span>。原样照抄 = 没过脑子，要扣分。</p>
-    </div>
-    <div class="blk">
-      <span class="tag orig">Monkey 原版</span>
-      <h3>主体骨架（28 词，整段照背）</h3>
-      <div class="item"><div class="sent">Regarding <span class="slot">…(sth)</span>, there are several points I would <b>mostly</b> like to mention. <span class="conn">First of all,</span> <span class="fill">论点 1</span>. <span class="conn">What's more,</span> <span class="fill">论点 2</span>. <span class="conn">In addition,</span> <span class="fill">论点 3</span>. For more details, you could refer to the attachment below.<button class="copy" aria-label="复制">⧉</button></div></div>
-      <p class="note">规矩：Regarding 后必须接名词；三个过渡词不许换成 <span class="en">last but not least</span> 之类（它们不分主次）；过渡词后首字母小写；<span class="en">mostly</span> 别丢（四篇范文原文都带）。三坑不够用时，用 <span class="en">and</span> 在第三点里追加第四点。论点从三元 9 句里挑。</p>
-      <p style="margin-top:10px"><button type="button" class="gobtn" data-subjump="mk-nine">去看三元 9 句 →</button></p>
-    </div>
-    <div class="blk">
-      <span class="tag orig">Monkey 原版</span>
-      <h3>尾段 2 选 1 + 落款</h3>
-      <p><b>① 不用回信</b>（告知 / 招募 / 回复问询）：</p>
-      <div class="item"><div class="sent">I would be glad if you found the information / suggestions mentioned above helpful. Should you have any further questions, please feel free to contact me.<span class="zh">提信息用 information，建议用 suggestions；found 是虚拟语气，写 find 也不扣分</span><button class="copy" aria-label="复制">⧉</button></div></div>
-      <p><b>② 要回信</b>（投诉 / 申请 / 建议 / 邀请 / 推荐）：</p>
-      <div class="item"><div class="sent">I would appreciate it if you could take my <span class="slot">complaint / application / recommendation / invitation / questions</span> into serious consideration. And I would be much obliged to you for an early and positive reply.<span class="zh">空里按文体填一个</span><button class="copy" aria-label="复制">⧉</button></div></div>
-      <p><b>落款规则：</b>写信 → <span class="en">Yours truly,</span> + 题干指定名，没指定默认 <span class="en">Li Ming</span>（Yours 只有 Y 大写）；通知 → 落<b>机构名 + 日期</b>，不署个人名。</p>
-    </div>
-    <div class="card"><b>判断方法只有一条：</b>看题干里有没有 <span class="en">notice</span> 这个词。有 = 通知；没有 = 写信（letter / email 都按信写）。正文骨架两边完全共用，只差头尾。</div>
-    <div class="vs">
-      <div class="col">
-        <h3>写信 Letter / Email</h3><p class="judge">题干没有 notice 时，一律按信写</p>
-        <table>
-          <tr><td>抬头</td><td><span class="en">Dear Xx,</span> 每词首字母大写 + 逗号</td></tr>
-          <tr><td>首句</td><td><span class="en">I am writing this letter to…</span></td></tr>
-          <tr><td>正文</td><td>主体段骨架 + 三元 9 句，与通知完全共用</td></tr>
-          <tr><td>尾段</td><td>按「要不要回信」二选一</td></tr>
-          <tr><td>落款</td><td><span class="en">Yours truly,<br>Li Ming</span>（右对齐）</td></tr>
-        </table>
-      </div>
-      <div class="col">
-        <h3>通知 Notice</h3><p class="judge">题干出现 notice 时才是通知</p>
-        <table>
-          <tr><td>标题</td><td>顶部居中大标题：<span class="en">Notice</span></td></tr>
-          <tr><td>抬头</td><td>没有 Dear，直接进正文</td></tr>
-          <tr><td>首句</td><td><span class="en">This notice is to…</span></td></tr>
-          <tr><td>正文</td><td>主体段骨架 + 三元 9 句，与写信完全共用</td></tr>
-          <tr><td>尾段</td><td>多用尾段①变体，或直接收尾</td></tr>
-          <tr><td>落款</td><td>右下角：发通知的单位 + 日期<br><span class="en">Students' Union<br>June 15, 2024</span>（日期按题干）</td></tr>
-        </table>
-      </div>
-    </div>
-    <div class="blk">
-      <span class="tag orig">Monkey 原版</span>
-      <h3>模板细则</h3>
-      <p><b>首段：</b>次要目的只有感谢 / 道歉 / 祝贺这类纯情感目的，题干没有就跳过。主要目的四选一都不贴时照抄题干，<b>必须换人称</b>（him → you，your → my）。</p>
-      <p><b>主体：</b>Regarding 后面必须接名词，别写成光秃秃的 <span class="en">Regarding, there are…</span>；<span class="en">Main Building</span> 两个词都大写，放不进主楼用 <span class="en">behind / beside the Main Building</span>。</p>
-      <p><b>附件句：</b>任何文体都能写，附件可以是照片、名单、资料。</p>
-      <p><b>词数：</b>全文约 100 词，固定骨架约占 50+ 词，真正要填的只有主体段 3 个论点。得分核心是<b>切题</b>，不是辞藻。</p>
-      <p style="margin-top:10px">易错清单全站只放一份，在融合版的自查步里：<button type="button" class="gobtn" data-jumpstep="step5">去看易错清单 →</button></p>
-    </div>
-  </div>
-
-  <div class="subpage" id="mk-samples">
-    <div class="blk">
-      <span class="tag orig">Monkey 原版 · 范文</span>
-      <h3>四篇真题范文，一句话拆清套法</h3>
-      <div class="sample"><div class="yr">2019<br>英一</div><div><b>支教项目回复问询</b> <span class="pill">纯 · 是什么</span><p>主要目的照抄题干（answer your inquiry…）；主体 = 时间地点（held at a rural school）+ 工作人员 orientation + 着装 properly；不需要回信 → 尾段①。全文约 113 词。</p></div></div>
-      <div class="sample"><div class="yr">2017<br>英一</div><div><b>给 Professor Cook 推荐景点</b> <span class="pill">纯 · 为什么</span><p>只推一个长城、把理由写足，不报菜名。主体 = 权威（official award from the United Nations）+ 群众（popularity among Chinese people）+ 个人（find it interesting to climb the Great Wall）。</p></div></div>
-      <div class="sample"><div class="yr">2016<br>英二</div><div><b>回复 Jack：感谢 + 翻译建议</b> <span class="pill">纯 · 怎么办</span><p>次要目的 thank you（题干 him 已换人称）+ 主要目的 give you my advice on translation；主体三句全用怎么办，第三点范文里也用 What's more，且写的是 study plan、experiences 复数。</p></div></div>
-      <div class="sample"><div class="yr">2019<br>英二</div><div><b>给 Professor Smith 筹划辩论会</b> <span class="pill">杂糅 · 为什么×2 + 是什么</span><p>两个主要目的并列照抄题干；主体 = 推荐主题 Didi Taxi（群众关注 + 个人觉得有吸引力）+ 活动安排（held at the Main Building + 工作人员，用 and 拼进第三点）。</p></div></div>
-      <p class="note" style="margin-top:10px"><b>杂糅题规律：</b>同一道题跨了两元就是杂糅题。不慌——三坑按需跨元混填即可，这正是三分归元法比「按类型背模板」强的地方。范文里引用的句子都是片段，原句看这里：</p>
-      <p style="margin-top:8px"><button type="button" class="gobtn" data-subjump="mk-nine">去看三元 9 句原句 →</button></p>
-    </div>
-  </div>
-</div>
-
-<!-- ============ 历年题型 ============ -->
-<div class="page" id="page-years">
-  <div class="sec-head"><h2>历年题型总表 · 2010–2026</h2><p>17 年真题<br>分两页看，不用长划</p></div>
-  <div class="subbar" data-subbar="years">
-    <button type="button" data-sub="years-rule" class="on">规律 + 近年（2020–2026）</button>
-    <button type="button" data-sub="years-early">早年（2010–2019）</button>
-  </div>
-
-  <div class="subpage active" id="years-rule">
-    <div class="card">
-      <h3>先看三条规律</h3>
-      <ul style="margin:6px 0 2px;padding-left:20px;font-size:14.5px">
-        <li><b>notice 17 年只考过 1 次</b>（2015）——绝大多数年份按「信」写就对了。</li>
-        <li><b>署名 2013 年起基本全是 Li Ming</b>——只有 2010–2012 三年用 Zhang Wei。</li>
-        <li><b>近年主流是「介绍 X + 再干一件事」</b>——第一个任务点多半是介绍，第二个是邀请 / 建议 / 征求意见。</li>
-      </ul>
-    </div>
-    <div class="card">
-      <table class="years">
-        <thead><tr><th>年份</th><th>对象</th><th>两个任务点</th><th>署名</th></tr></thead>
-        <tbody>
-          <tr><td class="yr" data-l="年份">2020</td><td data-l="对象">国际学生</td><td data-l="两个任务点">介绍历史古迹 + 给参观贴士</td><td data-l="署名">Li Ming</td></tr>
-          <tr><td class="yr" data-l="年份">2021</td><td data-l="对象">Jack</td><td data-l="两个任务点">邀请参加线上会议 + 告知细节</td><td data-l="署名">Li Ming</td></tr>
-          <tr><td class="yr" data-l="年份">2022</td><td data-l="对象">国际学生</td><td data-l="两个任务点">介绍美食节 + 邀请参加</td><td data-l="署名">Li Ming</td></tr>
-          <tr><td class="yr" data-l="年份">2023</td><td data-l="对象">David</td><td data-l="两个任务点">建议选哪个展 + 给理由</td><td data-l="署名">Li Ming</td></tr>
-          <tr><td class="yr" data-l="年份">2024</td><td data-l="对象">Jack</td><td data-l="两个任务点">提出调研计划 + 征求意见</td><td data-l="署名">Li Ming</td></tr>
-          <tr><td class="yr" data-l="年份">2025</td><td data-l="对象">John</td><td data-l="两个任务点">介绍短剧 + 邀请参演</td><td data-l="署名">Li Ming</td></tr>
-          <tr><td class="yr" data-l="年份">2026</td><td data-l="对象">Jack</td><td data-l="两个任务点">说看旅行视频的感受 + 想多了解</td><td data-l="署名">Li Ming</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-
-  <div class="subpage" id="years-early">
-    <div class="card">
-      <table class="years">
-        <thead><tr><th>年份</th><th>对象</th><th>两个任务点</th><th>署名</th></tr></thead>
-        <tbody>
-          <tr><td class="yr" data-l="年份">2010</td><td data-l="对象">美国同事</td><td data-l="两个任务点">感谢接待 + 欢迎来华</td><td data-l="署名">Zhang Wei</td></tr>
-          <tr><td class="yr" data-l="年份">2011</td><td data-l="对象">表弟妹</td><td data-l="两个任务点">祝贺考上大学 + 给建议</td><td data-l="署名">Zhang Wei</td></tr>
-          <tr><td class="yr" data-l="年份">2012</td><td data-l="对象">网店客服</td><td data-l="两个任务点">投诉 + 要求尽快解决</td><td data-l="署名">Zhang Wei</td></tr>
-          <tr><td class="yr" data-l="年份">2013</td><td data-l="对象">全班同学</td><td data-l="两个任务点">告知慈善义卖细节 + 号召参加</td><td data-l="署名">Li Ming</td></tr>
-          <tr><td class="yr" data-l="年份">2014</td><td data-l="对象">室友 John</td><td data-l="两个任务点">介绍生活习惯 + 求建议</td><td data-l="署名">Li Ming</td></tr>
-          <tr><td class="yr" data-l="年份">2015</td><td data-l="对象">通知全校</td><td data-l="两个任务点">介绍夏令营 + 招募志愿者</td><td data-l="署名">禁署名（落机构 + 日期）</td></tr>
-          <tr><td class="yr" data-l="年份">2016</td><td data-l="对象">Jack（回信）</td><td data-l="两个任务点">感谢祝贺 + 给翻译建议</td><td data-l="署名">Li Ming</td></tr>
-          <tr><td class="yr" data-l="年份">2017</td><td data-l="对象">Williams 教授（回函）</td><td data-l="两个任务点">接受邀请 + 介绍演讲要点</td><td data-l="署名">Li Ming</td></tr>
-          <tr><td class="yr" data-l="年份">2018</td><td data-l="对象">Smith 教授</td><td data-l="两个任务点">道歉解释取消拜访 + 提议改期</td><td data-l="署名">Li Ming</td></tr>
-          <tr><td class="yr" data-l="年份">2019</td><td data-l="对象">Smith 教授</td><td data-l="两个任务点">推荐辩论题加理由 + 汇报安排</td><td data-l="署名">Li Ming</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-</div>
 
 <!-- ============ 拼文练习 ============ -->
-<div class="page" id="page-builder">
-  <div class="sec-head"><h2>拼文练习</h2><p>选一选<br>骨架自动拼好</p></div>
-  <div class="card builder">
-   <div class="bgrid">
-    <div>
-    <label for="b-type">文体</label>
-    <select id="b-type"><option value="letter">写信（题干没有 notice）</option><option value="notice">通知（题干有 notice）</option></select>
-    <label for="b-purpose">主要目的</label>
-    <select id="b-purpose">
-      <option value="info">① 给信息 offer you some information about…</option>
-      <option value="sugg">① 给建议 offer you some suggestions on…</option>
-      <option value="invite">② 邀请 extend you an invitation to…</option>
-      <option value="recommend">③ 推荐 recommend you…</option>
-      <option value="inquiry">④ 照抄题干 answer your inquiry…（记得换人称）</option>
-    </select>
-    <label for="b-yuan">主体段用哪一元</label>
-    <select id="b-yuan">
-      <option value="what">① 是什么（时间地点 + 工作人员 + 着装）</option>
-      <option value="why">② 为什么（权威 + 群众 + 个人）</option>
-      <option value="how">③ 怎么办（认识 + 经验 + 计划）</option>
-      <option value="mix">杂糅（为什么 ×2 + 是什么 ×1）</option>
-    </select>
-    <label for="b-tail">尾段</label>
-    <select id="b-tail"><option value="no">① 不需要回信（信息有用就好）</option><option value="yes">② 需要回信（请认真考虑）</option></select>
-    <label>占位符 · 填了实时进范文，没填的留【】提醒你</label>
-    <div class="phgrid">
-      <div><label for="f-recip">收信人</label><input id="f-recip" type="text" placeholder="如 Jack"></div>
-      <div><label for="f-topic">主题</label><input id="f-topic" type="text" placeholder="题目在讲什么"></div>
-      <div><label for="f-event">活动名</label><input id="f-event" type="text" placeholder="要参加的活动"></div>
-      <div><label for="f-time">时间</label><input id="f-time" type="text" placeholder="如 next Sunday"></div>
-      <div><label for="f-place">地点</label><input id="f-place" type="text" placeholder="在哪举行"></div>
-      <div><label for="f-item">推荐/介绍对象</label><input id="f-item" type="text" placeholder="要推荐的东西"></div>
-      <div><label for="f-crowd">人群</label><input id="f-crowd" type="text" placeholder="如 students"></div>
-      <div><label for="f-people">出席人员</label><input id="f-people" type="text" placeholder="如 teachers"></div>
-      <div><label for="f-sign">署名</label><input id="f-sign" type="text" placeholder="没指定写 Li Ming"></div>
-      <div><label for="f-org">落款单位</label><input id="f-org" type="text" placeholder="如 Students' Union"></div>
-      <div><label for="f-date">日期</label><input id="f-date" type="text" placeholder="如 June 15, 2024"></div>
-    </div>
-    </div>
-    <div>
-    <div id="preview" class="en"></div>
-    <p style="font-size:13px;color:var(--ink2)">黑底白字 = 还没填的占位符；每句下面的小字是这句的用法，照着填就不会错。</p>
-    <button class="btn" id="b-copy">⧉ 复制全文</button> <span id="b-done" style="font-size:13.5px;font-weight:700"></span>
-    </div>
-   </div>
-  </div>
+<section id="mod-pinwen" hidden>
+<div class="card">
+<div class="field">
+<label for="b-type">文体</label>
+<select id="b-type"><option value="letter">写信（题干没有 notice）</option><option value="notice">通知（题干有 notice）</option></select>
 </div>
+<div class="field">
+<label for="b-purpose">主要目的</label>
+<select id="b-purpose">
+<option value="info">① 给信息 offer you some information about…</option>
+<option value="sugg">① 给建议 offer you some suggestions on…</option>
+<option value="invite">② 邀请 extend you an invitation to…</option>
+<option value="recommend">③ 推荐 recommend you…</option>
+<option value="inquiry">④ 照抄题干 answer your inquiry…（记得换人称）</option>
+</select>
+</div>
+<div class="field">
+<label for="b-yuan">主体段用哪一元</label>
+<select id="b-yuan">
+<option value="what">① 是什么（时间地点 + 工作人员 + 着装）</option>
+<option value="why">② 为什么（权威 + 群众 + 个人）</option>
+<option value="how">③ 怎么办（认识 + 经验 + 计划）</option>
+<option value="mix">杂糅（为什么 ×2 + 是什么 ×1）</option>
+</select>
+</div>
+<div class="field">
+<label for="b-tail">尾段</label>
+<select id="b-tail"><option value="no">① 不需要回信（信息有用就好）</option><option value="yes">② 需要回信（请认真考虑）</option></select>
+</div>
+<div class="field">
+<label>占位符 · 填了实时进范文，没填的留提醒你</label>
+<div class="phgrid">
+<div class="field"><label for="f-recip">收信人</label><input id="f-recip" type="text" placeholder="如 Jack"></div>
+<div class="field"><label for="f-topic">主题</label><input id="f-topic" type="text" placeholder="题目在讲什么"></div>
+<div class="field"><label for="f-event">活动名</label><input id="f-event" type="text" placeholder="要参加的活动"></div>
+<div class="field"><label for="f-time">时间</label><input id="f-time" type="text" placeholder="如 next Sunday"></div>
+<div class="field"><label for="f-place">地点</label><input id="f-place" type="text" placeholder="在哪举行"></div>
+<div class="field"><label for="f-item">推荐/介绍对象</label><input id="f-item" type="text" placeholder="要推荐的东西"></div>
+<div class="field"><label for="f-crowd">人群</label><input id="f-crowd" type="text" placeholder="如 students"></div>
+<div class="field"><label for="f-people">出席人员</label><input id="f-people" type="text" placeholder="如 teachers"></div>
+<div class="field"><label for="f-sign">署名</label><input id="f-sign" type="text" placeholder="没指定写 Li Ming"></div>
+<div class="field"><label for="f-org">落款单位</label><input id="f-org" type="text" placeholder="如 Students' Union"></div>
+<div class="field"><label for="f-date">日期</label><input id="f-date" type="text" placeholder="如 June 15, 2024"></div>
+</div>
+</div>
+<div id="preview" class="preview en"></div>
+<p style="font-size:13px;color:var(--sub)">黑底白字 = 还没填的占位符；每句下面的小字是这句的用法，照着填就不会错。预览里的英文同样可以点词查义。</p>
+<button class="copybtn" id="b-copy">⧉ 复制全文</button> <span id="b-done" style="font-size:13.5px;font-weight:700"></span>
+</div>
+</section>
 
-<footer>模板来源：Monkey 考研英语「三分归元法」（强化作文第三讲）。「我们升级版」页是融合后的一套完整模板，每条标了出处（原版保留 / 我们新补 / 我们版（新））；「Monkey 原版」页只放老师原版，供对照查阅。未覆盖的道歉 / 问询 / 求职信，老师 12 月串讲后再补——求职信的本质已剧透：就是「为什么选我」（证书 = 权威、口碑 = 群众、喜欢 = 个人）。</footer>
+<!-- ============ 历年题型 ============ -->
+<section id="mod-years" hidden>
+<div class="banner">历年题型总表 · 2010–2026<span class="small">17 年真题，分两页看，不用长划。</span></div>
+<div class="pgroup" data-pager="years">
+<div class="ppage">
+<div class="card">
+<h3>先看三条规律</h3>
+<ul style="margin:6px 0 2px;padding-left:20px;font-size:14.5px">
+<li><b>notice 17 年只考过 1 次</b>（2015）——绝大多数年份按「信」写就对了。</li>
+<li><b>署名 2013 年起基本全是 Li Ming</b>——只有 2010–2012 三年用 Zhang Wei。</li>
+<li><b>近年主流是「介绍 X + 再干一件事」</b>——第一个任务点多半是介绍，第二个是邀请 / 建议 / 征求意见。</li>
+</ul>
+</div>
+<div class="card">
+<table class="years">
+<thead><tr><th>年份</th><th>对象</th><th>两个任务点</th><th>署名</th></tr></thead>
+<tbody>
+<tr><td class="yr" data-l="年份">2020</td><td data-l="对象">国际学生</td><td data-l="两个任务点">介绍历史古迹 + 给参观贴士</td><td data-l="署名">Li Ming</td></tr>
+<tr><td class="yr" data-l="年份">2021</td><td data-l="对象">Jack</td><td data-l="两个任务点">邀请参加线上会议 + 告知细节</td><td data-l="署名">Li Ming</td></tr>
+<tr><td class="yr" data-l="年份">2022</td><td data-l="对象">国际学生</td><td data-l="两个任务点">介绍美食节 + 邀请参加</td><td data-l="署名">Li Ming</td></tr>
+<tr><td class="yr" data-l="年份">2023</td><td data-l="对象">David</td><td data-l="两个任务点">建议选哪个展 + 给理由</td><td data-l="署名">Li Ming</td></tr>
+<tr><td class="yr" data-l="年份">2024</td><td data-l="对象">Jack</td><td data-l="两个任务点">提出调研计划 + 征求意见</td><td data-l="署名">Li Ming</td></tr>
+<tr><td class="yr" data-l="年份">2025</td><td data-l="对象">John</td><td data-l="两个任务点">介绍短剧 + 邀请参演</td><td data-l="署名">Li Ming</td></tr>
+<tr><td class="yr" data-l="年份">2026</td><td data-l="对象">Jack</td><td data-l="两个任务点">说看旅行视频的感受 + 想多了解</td><td data-l="署名">Li Ming</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="ppage" hidden>
+<div class="card">
+<table class="years">
+<thead><tr><th>年份</th><th>对象</th><th>两个任务点</th><th>署名</th></tr></thead>
+<tbody>
+<tr><td class="yr" data-l="年份">2010</td><td data-l="对象">美国同事</td><td data-l="两个任务点">感谢接待 + 欢迎来华</td><td data-l="署名">Zhang Wei</td></tr>
+<tr><td class="yr" data-l="年份">2011</td><td data-l="对象">表弟妹</td><td data-l="两个任务点">祝贺考上大学 + 给建议</td><td data-l="署名">Zhang Wei</td></tr>
+<tr><td class="yr" data-l="年份">2012</td><td data-l="对象">网店客服</td><td data-l="两个任务点">投诉 + 要求尽快解决</td><td data-l="署名">Zhang Wei</td></tr>
+<tr><td class="yr" data-l="年份">2013</td><td data-l="对象">全班同学</td><td data-l="两个任务点">告知慈善义卖细节 + 号召参加</td><td data-l="署名">Li Ming</td></tr>
+<tr><td class="yr" data-l="年份">2014</td><td data-l="对象">室友 John</td><td data-l="两个任务点">介绍生活习惯 + 求建议</td><td data-l="署名">Li Ming</td></tr>
+<tr><td class="yr" data-l="年份">2015</td><td data-l="对象">通知全校</td><td data-l="两个任务点">介绍夏令营 + 招募志愿者</td><td data-l="署名">禁署名（落机构 + 日期）</td></tr>
+<tr><td class="yr" data-l="年份">2016</td><td data-l="对象">Jack（回信）</td><td data-l="两个任务点">感谢祝贺 + 给翻译建议</td><td data-l="署名">Li Ming</td></tr>
+<tr><td class="yr" data-l="年份">2017</td><td data-l="对象">Williams 教授（回函）</td><td data-l="两个任务点">接受邀请 + 介绍演讲要点</td><td data-l="署名">Li Ming</td></tr>
+<tr><td class="yr" data-l="年份">2018</td><td data-l="对象">Smith 教授</td><td data-l="两个任务点">道歉解释取消拜访 + 提议改期</td><td data-l="署名">Li Ming</td></tr>
+<tr><td class="yr" data-l="年份">2019</td><td data-l="对象">Smith 教授</td><td data-l="两个任务点">推荐辩论题加理由 + 汇报安排</td><td data-l="署名">Li Ming</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="pager">
+<button data-prev>← 上一步</button>
+<span class="pageno"></span>
+<button data-next>下一步 →</button>
+</div>
+</div>
+</section>
+
+<footer>模板来源：Monkey 考研英语「三分归元法」（强化作文第三讲）。「模板」模块的我们版是融合后的一套完整模板，每条标了出处（原版保留 / 我们新补 / 我们版（新））；Monkey 原版在同一模块的版本切换里，只放老师原版，供对照查阅。未覆盖的道歉 / 问询 / 求职信，老师 12 月串讲后再补——求职信的本质已剧透：就是「为什么选我」（证书 = 权威、口碑 = 群众、喜欢 = 个人）。</footer>
+</main>
+
+<!-- 点词释义条 -->
+<div id="defbar" role="status" aria-live="polite">
+<span class="dw en" id="defWord"></span>
+<span class="dm" id="defMean"></span>
+<button id="defclose" aria-label="关闭释义">×</button>
 </div>
 
 <script>
 (function(){
-  // copy buttons (strip tags, translations and usage notes)
-  document.querySelectorAll('.sent .copy').forEach(function(btn){
-    btn.addEventListener('click',function(){
-      var box=btn.parentElement.cloneNode(true);
-      ['.copy','.zh','.use'].forEach(function(sel){var el=box.querySelector(sel); if(el) el.remove();});
-      var txt=box.textContent.replace(/\s+/g,' ').trim();
-      if(navigator.clipboard){ navigator.clipboard.writeText(txt).then(function(){
-        btn.textContent='✓'; btn.classList.add('done');
-        setTimeout(function(){btn.textContent='⧉';btn.classList.remove('done');},1500);
-      }); }
-    });
-  });
-  // main tabs
-  var tabs=document.querySelectorAll('#tabbar button');
-  function showPage(id){
-    document.querySelectorAll('.page').forEach(function(p){p.classList.toggle('active',p.id===id);});
-    tabs.forEach(function(b){b.classList.toggle('on',b.getAttribute('data-page')===id);});
-    window.scrollTo(0,0);
-  }
-  tabs.forEach(function(b){b.addEventListener('click',function(){showPage(b.getAttribute('data-page'));});});
-  // steps (paginated, no long scroll)
-  var stepBtns=document.querySelectorAll('#stepnav button');
-  function showStep(id){
-    document.querySelectorAll('.steppane').forEach(function(p){p.classList.toggle('active',p.id===id);});
-    stepBtns.forEach(function(b){b.classList.toggle('on',b.getAttribute('data-step')===id);});
-    var up=document.getElementById('page-up');
-    if(!up.classList.contains('active')) showPage('page-up');
-    window.scrollTo(0,0);
-  }
-  stepBtns.forEach(function(b){b.addEventListener('click',function(){showStep(b.getAttribute('data-step'));});});
-  document.querySelectorAll('[data-goto]').forEach(function(b){
-    b.addEventListener('click',function(){showStep(b.getAttribute('data-goto'));});
-  });
-  document.querySelectorAll('[data-jumpstep]').forEach(function(b){
-    b.addEventListener('click',function(){showStep(b.getAttribute('data-jumpstep'));});
-  });
-  // generic sub-bars
-  document.querySelectorAll('[data-subbar]').forEach(function(bar){
-    var btns=bar.querySelectorAll('button');
-    btns.forEach(function(b){b.addEventListener('click',function(){
-      var id=b.getAttribute('data-sub');
-      var page=bar.closest('.page');
-      page.querySelectorAll('.subpage').forEach(function(p){p.classList.toggle('active',p.id===id);});
-      btns.forEach(function(x){x.classList.toggle('on',x===b);});
-      window.scrollTo(0,0);
-    });});
-  });
-  // jump to a sub-page inside the same page
-  document.querySelectorAll('[data-subjump]').forEach(function(b){
-    b.addEventListener('click',function(){
-      var id=b.getAttribute('data-subjump');
-      var page=b.closest('.page');
-      page.querySelectorAll('.subpage').forEach(function(p){p.classList.toggle('active',p.id===id);});
-      page.querySelectorAll('[data-subbar] button').forEach(function(x){x.classList.toggle('on',x.getAttribute('data-sub')===id);});
-      window.scrollTo(0,0);
-    });
-  });
-  // builder: placeholder-driven, live fill, per-sentence usage notes
-  var FIELDS={
-    recip:{label:'收信人',id:'f-recip'},
-    topic:{label:'主题',id:'f-topic'},
-    event:{label:'活动名',id:'f-event'},
-    time:{label:'时间',id:'f-time'},
-    place:{label:'地点',id:'f-place'},
-    item:{label:'推荐对象',id:'f-item'},
-    crowd:{label:'人群',id:'f-crowd'},
-    people:{label:'出席人员',id:'f-people'},
-    sign:{label:'署名',id:'f-sign'},
-    org:{label:'落款单位',id:'f-org'},
-    date:{label:'日期',id:'f-date'}
-  };
-  var curTailword='questions';
-  function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
-  function fval(key){
-    var f=FIELDS[key]; if(!f||!f.id) return '';
-    var el=document.getElementById(f.id); return el?el.value.trim():'';
-  }
-  function renderHTML(tpl){
-    return esc(tpl).replace(/\{(\w+)\}/g,function(m,k){
-      if(k==='tailword') return '<span class="fv">'+curTailword+'</span>';
-      var v=fval(k);
-      if(v) return '<span class="fv">'+esc(v)+'</span>';
-      return '<span class="ph">【'+FIELDS[k].label+'】</span>';
-    });
-  }
-  function renderText(tpl){
-    return tpl.replace(/\{(\w+)\}/g,function(m,k){
-      if(k==='tailword') return curTailword;
-      var v=fval(k);
-      return v? v : '【'+FIELDS[k].label+'】';
-    });
-  }
-  var PURPOSE={
-    info:{t:'offer you some information about {topic}',n:'<b>首段 · 说清来意。</b>information 不可数，永远不加 s；about 后填主题。'},
-    sugg:{t:'offer you some suggestions about {topic}',n:'<b>首段 · 说清来意。</b>suggestions 是「建议」，不止一条，要加 s；about 后填主题。'},
-    invite:{t:'extend you an invitation to attend {event}',n:'<b>首段 · 说清来意。</b>attend 后接活动名；活动名要用题目给的那个，别自己编。'},
-    recommend:{t:'recommend you {item}',n:'<b>首段 · 说清来意。</b>recommend you + 东西：先人后物；这里填你要推荐的东西。'},
-    inquiry:{t:'answer your inquiry about {topic}',n:'<b>首段 · 照抄题干式。</b>inquiry 是对方的询问；照抄题干时必须换人称：him → you、your → my。'}
-  };
-  var TAILWORD={info:'questions',sugg:'suggestions',invite:'invitation',recommend:'recommendation',inquiry:'questions'};
-  var YUAN={
-    what:[
-      {t:'it will take place at {place} on {time}',n:'<b>第 1 点 · 时间地点。</b>at 后填地点（校内小地方用 at，大城市用 in），on 后填时间；讲静态位置时换成 it is located at / in…。'},
-      {t:'our {people} will be there to give you all the help and guidance you need',n:'<b>第 2 点 · 出席人员。</b>按活动填：老师 teachers、志愿者 volunteers、组织者 organizers；不填出席人员时这句就是 Our team will be there…。'},
-      {t:'it is better to be properly dressed for the occasion',n:'<b>第 3 点 · 着装。</b>properly 可换 warmly（冬天户外）/ plainly（支教、劳动），按场合三选一；题目没提着装就删这句，换一条细节。'}
-    ],
-    why:[
-      {t:'it has an official award from the authority',n:'<b>第 1 点 · 权威。</b>it 指你推荐的东西；award 可换 qualification / recognition，三选一。推长城、故宫这类文化遗产，换升级句：It has been listed as a World Cultural Heritage site by the United Nations. 没有官方背书就把群众句提到第 1 点。'},
-      {t:'it is very popular with {crowd}',n:'<b>第 2 点 · 群众。</b>popular with 后面接人群，随题换（students / consumers / citizens…）；讲关注度时换关注版：it has drawn a lot of attention from…，from 后同样接人群。'},
-      {t:'as for me, I am truly attracted by {item}',n:'<b>第 3 点 · 个人（事物版）。</b>by 后填推荐对象；推荐的是活动时换活动版：As for me, I really enjoy doing…, and I believe you will enjoy it too. 理由顺序固定：权威 → 群众 → 个人，别打乱。'}
-    ],
-    how:[
-      {t:'the first step is to look at {topic} in the right way and form a correct view of it',n:'<b>第 1 点 · 端正认识。</b>look at 后填主题；新句短、好背，整句照抄别改写。'},
-      {t:'you could learn from useful experience shared by others on the Internet, whether from China or abroad, from the past or the present',n:'<b>第 2 点 · 找经验。</b>新句已去掉知乎（那是 Monkey 最显眼的标记）；相关 / 先进 / 国际 / 历史的意思揉在后半句 whether… 里，整句照抄。'},
-      {t:'make a practical plan, and then carry it out step by step without delay',n:'<b>第 3 点 · 定计划。</b>plan 前加领域词更像自己的：study plan / training plan；新句是祈使句，短块好背。'}
-    ],
-    mix:[
-      {t:'{item} has drawn a lot of attention from {crowd}',n:'<b>第 1 点 · 群众（关注版）。</b>填推荐的东西和人群；from 后接人群，随题换。'},
-      {t:'as for me, I really enjoy discussing {topic}, and I believe you will enjoy it too',n:'<b>第 2 点 · 个人（活动版）。</b>discussing 后填主题；这是活动版的新句，事物版是 As for me, I am truly attracted by it。'},
-      {t:'it will take place at {place} on {time}, and our {people} will be there to give you all the help and guidance you need',n:'<b>第 3 点 · 活动安排。</b>是什么的句子用 and 拼进第三点：前半填时间、地点，后半填出席人员（可换 teachers / volunteers）。'}
-    ]
-  };
-  var TAILS={
-    no:[
-      {t:'I hope the information above will be of some help to you.',n:'<b>尾段 · 不用回信。</b>正文是给建议的题，把 information 换成 suggestions（加 s）；information 不可数，永远不加 s。'},
-      {t:'If you have any other questions, please do not hesitate to contact me.',n:'<b>尾段 · 留联系。</b>固定收尾照抄；通知类最好再加一句下一步：去哪、找谁、截止哪天，写死一个。'}
-    ],
-    yes:[
-      {t:'I hope you will think carefully about my {tailword}, and I am looking forward to hearing from you soon.',n:'<b>尾段 · 要回信。</b>下划线的词按目的自动换：邀请 invitation、推荐 recommendation、给信息 questions；新句一句说完，短、好背。'}
-    ]
-  };
-  var plainText='';
-  function build(){
-    var type=document.getElementById('b-type').value;
-    var pkey=document.getElementById('b-purpose').value;
-    var purpose=PURPOSE[pkey];
-    curTailword=TAILWORD[pkey];
-    var S=[],p=0;
-    if(type==='notice'){
-      S.push({t:'Notice',n:'<b>标题。</b>Notice 单独一行居中；通知没有 Dear，也不写 Yours truly。',p:p}); p++;
-      S.push({t:'This notice is to '+purpose.t+'.',n:purpose.n,p:p});
-    }else{
-      S.push({t:'Dear {recip},',n:'<b>抬头。</b>收信人每个词首字母大写，末尾加逗号；不知道具体名字就写 Dear Sir or Madam,。',p:p}); p++;
-      S.push({t:'I am writing this letter to '+purpose.t+'.',n:purpose.n,p:p});
-    }
-    p++;
-    S.push({t:'As for {topic}, here are a few points I would like to share with you.',n:'<b>主体 · 骨架开头。</b>整句照背别改；As for 后必须接名词（就是主题）。',p:p});
-    var conn=['First of all, ',"What's more, ",'In addition, '];
-    YUAN[document.getElementById('b-yuan').value].forEach(function(pt,i){
-      S.push({t:conn[i]+pt.t+'.',n:pt.n,p:p});
-    });
-    S.push({t:'Please see the attachment for more details.',n:'<b>主体 · 附件句。</b>只有你给对方细节时才用；反过来向对方要细节（问询类题）就整句删掉，方向别反。',p:p});
-    p++;
-    TAILS[document.getElementById('b-tail').value].forEach(function(s){ S.push({t:s.t,n:s.n,p:p}); });
-    p++;
-    if(type==='notice'){
-      S.push({t:'{org}',n:'<b>落款。</b>右下角写发通知的单位，不署个人名。',p:p}); p++;
-      S.push({t:'{date}',n:'<b>落款 · 日期。</b>写在单位下面，照题干给的日期填，月份用英文全称（如 June）。',p:p});
-    }else{
-      S.push({t:'Yours truly,',n:'<b>落款。</b>Yours 只有 Y 大写，后跟逗号。',p:p}); p++;
-      S.push({t:'{sign}',n:'<b>落款 · 署名。</b>题干指定谁签就签谁；没指定，默认写 Li Ming。',p:p});
-    }
-    var html='';
-    S.forEach(function(s,i){
-      var bp=(i>0&&s.p!==S[i-1].p)?' bp':'';
-      html+='<div class="bs'+bp+'"><span class="bt">'+renderHTML(s.t)+'</span><span class="bn">'+s.n+'</span></div>';
-    });
-    document.getElementById('preview').innerHTML=html;
-    var paras=[],cur=[],lastp=-1;
-    S.forEach(function(s){
-      if(s.p!==lastp){ if(cur.length)paras.push(cur.join(' ')); cur=[]; lastp=s.p; }
-      cur.push(renderText(s.t));
-    });
-    if(cur.length)paras.push(cur.join(' '));
-    plainText=paras.join('\n\n');
-  }
-  ['b-type','b-purpose','b-yuan','b-tail'].forEach(function(id){document.getElementById(id).addEventListener('change',build);});
-  Object.keys(FIELDS).forEach(function(k){
-    var f=FIELDS[k];
-    if(f.id) document.getElementById(f.id).addEventListener('input',build);
-  });
-  build();
-  document.getElementById('b-copy').addEventListener('click',function(){
-    if(!navigator.clipboard) return;
-    navigator.clipboard.writeText(plainText).then(function(){
-      var d=document.getElementById('b-done'); d.textContent='已复制，去粘贴练习吧';
-      setTimeout(function(){d.textContent='';},2000);
-    });
-  });
+"use strict";
+var LS_KEY = "ying-yu-xiao-zuo-wen-mo-ban-pos";
+var state = { mod:"shenti", tver:"ours", paraOurs:0, paraMonkey:0, enOnly:false, pages:{ shenti:0, years:0}};
+try{
+var saved = JSON.parse(localStorage.getItem(LS_KEY) || "null");
+if(saved){
+if(["shenti","muban","pinwen","years"].indexOf(saved.mod) >= 0) state.mod = saved.mod;
+if(saved.tver === "monkey" || saved.tver === "ours") state.tver = saved.tver;
+if(typeof saved.paraOurs === "number") state.paraOurs = Math.min(4, Math.max(0, saved.paraOurs));
+if(typeof saved.paraMonkey === "number") state.paraMonkey = Math.min(2, Math.max(0, saved.paraMonkey));
+if(typeof saved.enOnly === "boolean") state.enOnly = saved.enOnly;
+if(saved.pages){ for(var k in state.pages){ if(typeof saved.pages[k] === "number") state.pages[k] = saved.pages[k];}}
+}
+}catch(e){}
+function save(){
+try{ localStorage.setItem(LS_KEY, JSON.stringify(state));}catch(e){}
+}
+
+/* ---------- 模块导航 ---------- */
+var mods = Array.prototype.slice.call(document.querySelectorAll(".mod"));
+function showMod(name){
+state.mod = name; save();
+mods.forEach(function(m){ m.setAttribute("aria-selected", m.getAttribute("data-mod") === name? "true": "false");});
+["shenti","muban","pinwen","years"].forEach(function(n){
+document.getElementById("mod-" + n).hidden = (n!== name);
+});
+window.scrollTo(0,0);
+}
+mods.forEach(function(m){ m.addEventListener("click", function(){ showMod(m.getAttribute("data-mod"));});});
+
+/* ---------- 通用分页器 ---------- */
+document.querySelectorAll(".pgroup").forEach(function(group){
+var key = group.getAttribute("data-pager");
+var pages = Array.prototype.slice.call(group.querySelectorAll(".ppage"));
+var prev = group.querySelector("[data-prev]");
+var next = group.querySelector("[data-next]");
+var no = group.querySelector(".pageno");
+function render(){
+var i = Math.min(pages.length - 1, Math.max(0, state.pages[key] || 0));
+state.pages[key] = i;
+pages.forEach(function(p, idx){ p.hidden = (idx!== i);});
+no.textContent = (i + 1) + " / " + pages.length;
+prev.disabled = (i === 0);
+next.disabled = (i === pages.length - 1);
+}
+prev.addEventListener("click", function(){ state.pages[key]--; save(); render();});
+next.addEventListener("click", function(){ state.pages[key]++; save(); render();});
+render();
+});
+
+/* ---------- 模板：版本切换 + 分页 + 只看英文 ---------- */
+var verTabs = Array.prototype.slice.call(document.querySelectorAll(".paratab[data-tver]"));
+var oursTabs = Array.prototype.slice.call(document.querySelectorAll(".paratab[data-opara]"));
+var monkeyTabs = Array.prototype.slice.call(document.querySelectorAll(".paratab[data-mpara]"));
+var paraPages = Array.prototype.slice.call(document.querySelectorAll(".parapage"));
+var tplPrev = document.getElementById("tplPrev");
+var tplNext = document.getElementById("tplNext");
+var tplNo = document.getElementById("tplNo");
+function tplCount(){ return state.tver === "ours"? 5: 3;}
+function tplCur(){ return state.tver === "ours"? state.paraOurs: state.paraMonkey;}
+function showTplPara(i){
+var count = tplCount();
+var cur = Math.min(count - 1, Math.max(0, i));
+if(state.tver === "ours") state.paraOurs = cur; else state.paraMonkey = cur;
+save();
+oursTabs.forEach(function(t){ t.setAttribute("aria-selected", Number(t.getAttribute("data-opara")) === state.paraOurs? "true": "false");});
+monkeyTabs.forEach(function(t){ t.setAttribute("aria-selected", Number(t.getAttribute("data-mpara")) === state.paraMonkey? "true": "false");});
+paraPages.forEach(function(p){ p.hidden =!(p.getAttribute("data-ver") === state.tver && Number(p.getAttribute("data-para-page")) === cur);});
+tplNo.textContent = (cur + 1) + " / " + count;
+tplPrev.disabled = (cur === 0);
+tplNext.disabled = (cur === count - 1);
+}
+function showTver(v){
+state.tver = (v === "monkey")? "monkey": "ours"; save();
+verTabs.forEach(function(t){ t.setAttribute("aria-selected", t.getAttribute("data-tver") === state.tver? "true": "false");});
+document.getElementById("oursParaTabs").hidden = (state.tver!== "ours");
+document.getElementById("monkeyParaTabs").hidden = (state.tver!== "monkey");
+showTplPara(tplCur());
+}
+verTabs.forEach(function(t){ t.addEventListener("click", function(){ showTver(t.getAttribute("data-tver"));});});
+oursTabs.forEach(function(t){ t.addEventListener("click", function(){ showTplPara(Number(t.getAttribute("data-opara")));});});
+monkeyTabs.forEach(function(t){ t.addEventListener("click", function(){ showTplPara(Number(t.getAttribute("data-mpara")));});});
+tplPrev.addEventListener("click", function(){ showTplPara(tplCur() - 1);});
+tplNext.addEventListener("click", function(){ showTplPara(tplCur() + 1);});
+
+var enSwitch = document.getElementById("enOnlySwitch");
+function applyEnOnly(){
+enSwitch.setAttribute("aria-pressed", state.enOnly? "true": "false");
+document.getElementById("mod-muban").classList.toggle("enonly", state.enOnly);
+}
+enSwitch.addEventListener("click", function(){
+state.enOnly =!state.enOnly; save(); applyEnOnly();
+});
+applyEnOnly();
+showTver(state.tver);
+
+/* ---------- 跨页跳转 ---------- */
+document.querySelectorAll("[data-goto-mpara]").forEach(function(b){
+b.addEventListener("click", function(){
+showMod("muban"); showTver("monkey"); showTplPara(Number(b.getAttribute("data-goto-mpara")));
+});
+});
+document.querySelectorAll("[data-goto-check]").forEach(function(b){
+b.addEventListener("click", function(){
+showMod("muban"); showTver("ours"); showTplPara(4);
+});
+});
+
+/* 初始模块（在拼文 build 之前先定位，避免无谓滚动由 build 触发） */
+showMod(state.mod);
+
+/* ---------- 点词查义：词表 ---------- */
+var DICT = {
+"i am writing this letter to":"我写这封信是为了…（写信首段固定开头）",
+"this notice is to":"本通知是为了…（通知首段固定开头）",
+"here are a few points i would like to share with you":"我想和你分享几点（主体骨架开头，我们版）",
+"i would like to share with you":"我想和你分享",
+"here are a few points":"这里有几点",
+"there are several points i would mostly like to mention":"有几点我特别想提（主体骨架开头，Monkey 原版）",
+"i would mostly like to mention":"我特别想提",
+"several points":"几点、好几点",
+"first of all":"首先",
+"what's more":"其次、而且",
+"in addition":"另外、此外",
+"please see the attachment for more details":"更多细节请见附件（附件句，我们版）",
+"see the attachment":"见附件",
+"for more details":"（想知道）更多细节",
+"refer to the attachment below":"看下面的附件",
+"the attachment below":"下面的附件",
+"for more details you could refer to the attachment below":"更多细节你可以看下面的附件（附件句，Monkey 原版）",
+"take place":"举行、发生（it will take place 它将举行）",
+"will take place":"将举行",
+"will be held":"将被举行（活动将被举办）",
+"is located in":"位于（讲静态位置时用）",
+"set off to the spot":"出发去现场",
+"set off":"出发",
+"go to the spot":"去现场",
+"make sure you are available then":"请确保你届时有空",
+"make sure":"确保、务必",
+"will be there to give you all the help and guidance you need":"会到场给你需要的一切帮助和引导",
+"will be there to":"会到场去…",
+"for the occasion":"为了这个场合",
+"has been listed as a world cultural heritage site by the united nations":"已被联合国列为世界文化遗产",
+"has been listed as":"已被列为",
+"world cultural heritage site":"世界文化遗产（遗址）",
+"cultural heritage":"文化遗产",
+"by the united nations":"由联合国（被动句里的执行者）",
+"the united nations":"联合国",
+"united nations":"联合国",
+"very popular with":"深受…欢迎",
+"popular with":"受…欢迎（popular with 后接人群）",
+"has drawn a lot of attention from":"引起了…的广泛关注",
+"drawn a lot of attention from":"引起了…的很多关注",
+"a lot of attention":"很多关注",
+"as for me":"至于我、就我而言",
+"as for":"至于、关于",
+"i really enjoy":"我真的很喜欢",
+"i believe you will enjoy it too":"我相信你也会喜欢它",
+"i am truly attracted by it":"我是真的被它吸引",
+"attracted by":"被…吸引",
+"find it disappointing that":"觉得…令人失望（find it disappointing that…）",
+"deeply impressed by":"被…深深打动、留下深刻印象",
+"the first step is to look at":"第一步是看待（look at 后接主题）",
+"the first step is to":"第一步是…",
+"first step":"第一步",
+"in the right way":"用对的方式",
+"form a correct view of it":"对它形成正确认识",
+"correct view":"正确认识",
+"learn from useful experience shared by others on the internet":"从网上别人分享的有用经验中学习",
+"learn from":"向…学习、从…中学习",
+"shared by others":"由别人分享的",
+"on the internet":"在互联网上",
+"whether from china or abroad":"无论来自中国还是国外",
+"from china or abroad":"来自中国或国外",
+"from the past or the present":"来自过去或现在",
+"the past or the present":"过去或现在",
+"carry it out step by step without delay":"一步一步毫不拖延地落实它",
+"carry it out":"落实它、执行它",
+"step by step":"一步一步地",
+"without delay":"毫不拖延",
+"cannot be turned on at all":"根本开不了机",
+"turned on":"被打开、开机（turn on 打开）",
+"at all":"根本、完全（否定句里加强语气）",
+"has caused me great inconvenience in my study":"给我的学习造成了很大不便",
+"great inconvenience":"很大不便",
+"in my study":"在我的学习中",
+"i demand a replacement or a full refund":"我要求换货或全额退款",
+"a full refund":"全额退款",
+"full refund":"全额退款",
+"will be of some help to you":"会对你有些帮助",
+"of some help":"有些帮助（be of some help 有些帮助）",
+"if you have any other questions":"如果你还有其他问题",
+"any other questions":"任何其他问题",
+"do not hesitate to contact me":"尽管联系我、不用客气直接联系我",
+"please do not hesitate to contact me":"有问题请尽管联系我",
+"contact me":"联系我",
+"think carefully about":"认真考虑",
+"i am looking forward to hearing from you soon":"我期待很快收到你的回复",
+"looking forward to hearing from you":"期待收到你的回复",
+"looking forward to":"期待、盼望",
+"hearing from you soon":"很快收到你的回复",
+"offer you some":"给你提供一些",
+"extend you an invitation to":"向你发出邀请去…",
+"an invitation to":"一份去…的邀请",
+"recommend you":"向你推荐",
+"how to do":"如何做",
+"provide you with":"为你提供",
+"it is highly recommended to be":"强烈建议（着装）…（Monkey 原版着装句）",
+"highly recommended":"强烈建议",
+"is awarded with the title of":"被授予…的称号",
+"awarded with the title of":"被授予…称号",
+"enjoys a widespread popularity":"广受欢迎（Monkey 原版群众句；popularity 前的 a 是原版的说法，我们版已改）",
+"a widespread popularity":"广泛的受欢迎程度",
+"widespread popularity":"广泛受欢迎",
+"i personally find it":"我个人觉得它…（find it + 形容词）",
+"personally find it":"个人觉得它",
+"put things into perspective":"摆正心态、全面看待问题",
+"into perspective":"（put things into perspective 摆正心态）",
+"establish a correct value about":"对…树立正确的价值观",
+"it's advisable to":"最好…、明智的做法是…",
+"look for":"寻找",
+"in this aspect":"在这方面",
+"on zhihu community":"在知乎社区（Monkey 原版标记句，我们版已弃）",
+"zhihu community":"知乎社区",
+"should be promptly carried out and remain high on your agenda":"应迅速执行并排在你的日程前列（Monkey 原版知行合一句）",
+"should be promptly carried out":"应迅速被执行",
+"remain high on your agenda":"在你的日程上排在前面",
+"on your agenda":"在你的日程上",
+"i would be glad if you found":"如果你觉得…我会很高兴（虚拟语气，Monkey 原版尾段）",
+"i would be glad if":"如果你…我会很高兴",
+"mentioned above":"上面提到的",
+"should you have any further questions":"如果你还有其他问题（倒装句，= If you should have…）",
+"further questions":"进一步的问题",
+"please feel free to contact me":"请尽管联系我",
+"feel free to":"尽管…、不用拘束地…",
+"i would appreciate it if you could take my":"如果你能…我将不胜感激",
+"i would appreciate it if":"如果你能…我将不胜感激",
+"take my":"考虑我的（take my … into consideration 考虑我的…）",
+"into serious consideration":"认真考虑（take … into serious consideration）",
+"serious consideration":"认真考虑",
+"i would be much obliged to you for an early and positive reply":"你若能早日积极回复，我将不胜感激（Monkey 原版尾段）",
+"much obliged to you":"非常感激你",
+"obliged to you":"感激你（be obliged to 感激）",
+"an early and positive reply":"早日积极的回复",
+"early and positive reply":"早日积极回复",
+"answer your inquiry about":"回复你关于…的询问",
+"answer your inquiry":"回复你的询问",
+"dear sir or madam":"尊敬的先生或女士（不知道收信人姓名时的抬头）",
+"sir or madam":"先生或女士",
+"yours truly":"你真诚的（书信落款）",
+"best wishes":"最美好的祝愿（给朋友的落款）",
+"main building":"主楼（专有名词，两个词都大写）",
+"next sunday":"下周日",
+"great wall":"长城",
+"i":"我","am":"是（be 的一种形式）","writing":"写（write 的 -ing 形式）","this":"这、这一",
+"letter":"信","notice":"通知","is":"是","offer":"提供、给予","you":"你、你们",
+"some":"一些","suggestions":"建议（复数，要加 s）","information":"信息（不可数，不加 s）",
+"about":"关于","sth":"某事、某物（something 的缩写，填空位）","how":"如何",
+"do":"做","extend":"发出、伸出（extend an invitation 发出邀请）","an":"一个、一份",
+"invitation":"邀请","recommend":"推荐","as":"作为、至于","for":"为了、给",
+"here":"这里","are":"是","a":"一个、一种","few":"几（个）","points":"点、要点",
+"would":"会、将（would like to 想要）","like":"喜欢、想要","share":"分享",
+"with":"和、跟","first":"第一、首先","of":"…的","all":"全部（first of all 首先）",
+"what's":"什么（what's more 而且、其次）","more":"更多、更",
+"in":"在…里、在…时","addition":"补充（in addition 另外）","please":"请",
+"see":"看、见","the":"这、那（定冠词）","attachment":"附件",
+"details":"细节（for more details 更多细节）","it":"它",
+"will":"将、会","take":"拿、举行（take place 举行）","place":"地点、举行（take place）",
+"located":"位于（be located in 位于）","behind":"在…后面","we":"我们",
+"meet":"见面、集合","then":"然后","go":"去","spot":"现场、地点",
+"together":"一起","and":"和、并且","make":"使、做","sure":"确保（make sure）",
+"available":"有空的、能参加的","our":"我们的","team":"团队",
+"be":"是（原形）","there":"那里（will be there 会到场）","give":"给、提供",
+"help":"帮助","guidance":"引导、指导","need":"需要",
+"better":"更好（it is better to 最好…）","properly":"得体地","warmly":"暖和地（穿得暖和）",
+"plainly":"朴素地","dressed":"穿着（be dressed 穿着…）","occasion":"场合",
+"has":"有（has been 已经…）","official":"官方的","award":"奖项",
+"qualification":"资质、资格","recognition":"认可","from":"从、来自",
+"authority":"官方、权威机构","been":"已经（has been listed 已经被列为）",
+"listed":"被列入（list 列入名单）","world":"世界","cultural":"文化的",
+"heritage":"遗产","site":"遗址、地点","by":"被、由",
+"united":"联合的","nations":"国家（United Nations 联合国）","very":"非常",
+"popular":"受欢迎的","drawn":"引起（draw 的过去分词，has drawn 已经引起）",
+"lot":"很多（a lot of 很多）","attention":"关注、注意","me":"我（as for me 至于我）",
+"really":"真的","enjoy":"喜欢、享受（enjoy doing 喜欢做…）",
+"believe":"相信","too":"也、太","truly":"真的、真诚地",
+"attracted":"被吸引（be attracted by 被…吸引）","personally":"个人地、就个人而言",
+"find":"觉得、发现（find it … 觉得它…）","disappointing":"令人失望的",
+"that":"那、引导从句的那个","was":"是（过去式）","deeply":"深深地",
+"impressed":"印象深刻（be impressed by 被…打动）","step":"一步",
+"look":"看（look at 看待）","at":"在、向","right":"对的、正确的",
+"way":"方式","form":"形成","correct":"正确的","view":"看法、观点",
+"could":"可以、能够","learn":"学习","useful":"有用的",
+"experience":"经验","shared":"被分享的","others":"其他人",
+"on":"在…上","internet":"互联网","whether":"是否、无论",
+"china":"中国","or":"或者","abroad":"国外","past":"过去",
+"present":"现在","practical":"切实可行的","plan":"计划",
+"carry":"执行（carry out 落实）","out":"出来（carry out 执行）",
+"without":"没有","delay":"拖延","cannot":"不能（正式写法，不缩写）",
+"turned":"被打开（turn on 开机）","caused":"造成了",
+"great":"很大的","inconvenience":"不便","my":"我的",
+"study":"学习","demand":"要求","replacement":"换货、替换品",
+"full":"全额的、满的","refund":"退款","hope":"希望",
+"above":"上面的","if":"如果","have":"有","any":"任何",
+"other":"其他的","questions":"问题（复数）","hesitate":"犹豫（do not hesitate 不要犹豫）",
+"contact":"联系","think":"想、认为","carefully":"认真地",
+"looking":"盼望（look forward to 期待）","forward":"向前（look forward to 期待）",
+"hearing":"收到消息（hear from 收到…的信）","soon":"很快、不久",
+"held":"被举行（be held 被举办）","gather":"集合、聚集",
+"set":"出发（set off 动身）","off":"离开（set off 出发）","staff":"工作人员",
+"provide":"提供","necessary":"必要的","orientation":"培训、情况介绍",
+"highly":"高度地、非常","awarded":"被授予","title":"称号",
+"material":"物质的","intangible":"非物质的","enjoys":"享有、受到",
+"widespread":"广泛的","popularity":"受欢迎程度（不可数，不加 a——我们版已修正）",
+"reputation":"声誉","concern":"关注、担忧","among":"在…之中",
+"students":"学生们","people":"人们","consumers":"消费者们",
+"interesting":"有趣的","attractive":"有吸引力的","beneficial":"有益的",
+"its":"它的（It's advisable 最好…）","advisable":"明智的、可取的",
+"put":"放（put things into perspective 摆正心态）","things":"事情",
+"into":"进入、成","perspective":"视角、心态",
+"establish":"建立、树立","value":"价值观、价值","primarily":"首先、首要地",
+"relevant":"相关的","advanced":"先进的","international":"国际的",
+"historical":"历史的","aspect":"方面","zhihu":"知乎",
+"community":"社区、群体","reasonable":"合理的",
+"should":"应该、应当","promptly":"迅速地、及时地","remain":"保持、仍然是",
+"high":"高的（remain high 排在前列）","your":"你的",
+"agenda":"日程、议事安排","regarding":"关于（Monkey 原版骨架开头）",
+"several":"几、数个","mostly":"特别地（原版骨架里的词，别丢）",
+"mention":"提到、提及","refer":"参考、查看","below":"下面的",
+"glad":"高兴的","found":"觉得（虚拟语气，= find）","helpful":"有帮助的",
+"further":"进一步的","feel":"觉得（feel free to 尽管…）",
+"free":"自由的（feel free 尽管）","appreciate":"感激",
+"serious":"认真的","consideration":"考虑","much":"非常（much obliged 非常感激）",
+"obliged":"感激的（be obliged to you 感激你）","early":"早的",
+"positive":"积极的","reply":"回复","answer":"回答、回复",
+"inquiry":"询问、问询","attend":"参加、出席","event":"活动",
+"dear":"亲爱的（书信抬头）","sir":"先生","madam":"女士",
+"yours":"你的（Yours truly 落款）","best":"最好的","wishes":"祝愿",
+"main":"主要的（Main Building 主楼）","building":"楼、建筑",
+"next":"下一个、下…","sunday":"周日","although":"虽然",
+"tried":"试过（have tried 已经试过）","times":"次（several times 好几次）",
+"work":"工作","daily":"日常的","life":"生活","teachers":"老师们",
+"volunteers":"志愿者们","organizers":"组织者们","citizens":"市民们",
+"young":"年轻的","local":"当地的","lecture":"讲座（lecture hall 报告厅）",
+"hall":"大厅","school":"学校","playground":"操场",
+"forbidden":"紫禁的（Forbidden City 紫禁城、故宫）","city":"城市",
+"discussing":"讨论（enjoy discussing 喜欢讨论）"
+};
+var FALLBACK_MEAN = "这个词在标注里有讲解——看这句下面的用法标注（选词 / 填空 / 注意）。";
+var PHRASES = Object.keys(DICT).filter(function(k){ return k.indexOf(" ") >= 0; })
+.sort(function(a, b){ return b.split(" ").length - a.split(" ").length; });
+
+function tokenizeEn(p){
+var nodes = Array.prototype.slice.call(p.childNodes);
+nodes.forEach(function(node){
+if(node.nodeType !== 3) return;
+var text = node.nodeValue;
+var parts = text.split(/([A-Za-z]+(?:'[A-Za-z]+)?)/);
+var wIdx = [];
+parts.forEach(function(part, idx){ if(idx % 2 === 1) wIdx.push(idx); });
+if(!wIdx.length) return;
+var groupLen = {}, groupKey = {}, consumed = {};
+for(var wi = 0; wi < wIdx.length; wi++){
+if(consumed[wi] || groupLen[wi]) continue;
+for(var pi = 0; pi < PHRASES.length; pi++){
+var pw = PHRASES[pi].split(" ");
+if(wi + pw.length > wIdx.length) continue;
+var ok = true;
+for(var k = 0; k < pw.length; k++){
+var wp = wi + k;
+if(consumed[wp] || groupLen[wp]){ ok = false; break; }
+if(parts[wIdx[wp]].toLowerCase() !== pw[k]){ ok = false; break; }
+if(k > 0){
+var between = parts.slice(wIdx[wp - 1] + 1, wIdx[wp]).join("");
+if(!/^\s+$/.test(between)){ ok = false; break; }
+}
+}
+if(ok){
+groupLen[wi] = pw.length;
+groupKey[wi] = PHRASES[pi];
+for(var k2 = 1; k2 < pw.length; k2++) consumed[wi + k2] = true;
+break;
+}
+}
+}
+var skipPart = {};
+Object.keys(groupLen).forEach(function(wk){
+var w2 = Number(wk), L = groupLen[w2];
+for(var pp = wIdx[w2] + 1; pp <= wIdx[w2 + L - 1]; pp++) skipPart[pp] = true;
+});
+var wordPosOfPart = {};
+wIdx.forEach(function(partIdx, wp3){ wordPosOfPart[partIdx] = wp3; });
+parts.forEach(function(part, idx){
+if(part === "" || skipPart[idx]) return;
+if(idx % 2 === 1){
+var wp4 = wordPosOfPart[idx];
+var span = document.createElement("span");
+span.className = "tok";
+if(groupLen[wp4]){
+span.setAttribute("data-w", groupKey[wp4]);
+span.textContent = parts.slice(idx, wIdx[wp4 + groupLen[wp4] - 1] + 1).join("");
+} else {
+span.setAttribute("data-w", part.toLowerCase());
+span.textContent = part;
+}
+p.insertBefore(span, node);
+} else {
+p.insertBefore(document.createTextNode(part), node);
+}
+});
+p.removeChild(node);
+});
+}
+document.querySelectorAll("#mod-muban .sent .en").forEach(tokenizeEn);
+
+var defbar = document.getElementById("defbar");
+var defWord = document.getElementById("defWord");
+var defMean = document.getElementById("defMean");
+var curTok = null;
+function hideDef(){
+defbar.classList.remove("show");
+if(curTok){ curTok.classList.remove("sel"); curTok = null; }
+}
+document.addEventListener("click", function(e){
+var t = e.target;
+var tok = (t && t.classList && t.classList.contains("tok"))? t: null;
+if(tok){
+if(curTok && curTok !== tok) curTok.classList.remove("sel");
+curTok = tok;
+tok.classList.add("sel");
+var key = tok.getAttribute("data-w");
+defWord.textContent = tok.textContent;
+defMean.textContent = DICT[key]? DICT[key]: FALLBACK_MEAN;
+defbar.classList.add("show");
+} else if(t && t.id === "defclose"){
+hideDef();
+} else if(!defbar.contains(t)){
+hideDef();
+}
+});
+
+/* ---------- 拼文练习（逻辑与原版一致） ---------- */
+var FIELDS = {
+recip:{label:'收信人',id:'f-recip'},
+topic:{label:'主题',id:'f-topic'},
+event:{label:'活动名',id:'f-event'},
+time:{label:'时间',id:'f-time'},
+place:{label:'地点',id:'f-place'},
+item:{label:'推荐对象',id:'f-item'},
+crowd:{label:'人群',id:'f-crowd'},
+people:{label:'出席人员',id:'f-people'},
+sign:{label:'署名',id:'f-sign'},
+org:{label:'落款单位',id:'f-org'},
+date:{label:'日期',id:'f-date'}
+};
+var curTailword = 'questions';
+function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+function fval(key){
+var f = FIELDS[key]; if(!f ||!f.id) return '';
+var el = document.getElementById(f.id); return el? el.value.trim(): '';
+}
+function renderHTML(tpl){
+return esc(tpl).replace(/\{(\w+)\}/g, function(m, k){
+if(k === 'tailword') return '<span class="fv">' + curTailword + '</span>';
+var v = fval(k);
+if(v) return '<span class="fv">' + esc(v) + '</span>';
+return '<span class="ph"></span>';
+});
+}
+function renderText(tpl){
+return tpl.replace(/\{(\w+)\}/g, function(m, k){
+if(k === 'tailword') return curTailword;
+var v = fval(k);
+return v? v: '';
+});
+}
+var PURPOSE = {
+info:{t:'offer you some information about {topic}', n:'<b>首段 · 说清来意。</b>information 不可数，永远不加 s；about 后填主题。'},
+sugg:{t:'offer you some suggestions about {topic}', n:'<b>首段 · 说清来意。</b>suggestions 是「建议」，不止一条，要加 s；about 后填主题。'},
+invite:{t:'extend you an invitation to attend {event}', n:'<b>首段 · 说清来意。</b>attend 后接活动名；活动名要用题目给的那个，别自己编。'},
+recommend:{t:'recommend you {item}', n:'<b>首段 · 说清来意。</b>recommend you + 东西：先人后物；这里填你要推荐的东西。'},
+inquiry:{t:'answer your inquiry about {topic}', n:'<b>首段 · 照抄题干式。</b>inquiry 是对方的询问；照抄题干时必须换人称：him → you、your → my。'}
+};
+var TAILWORD = {info:'questions', sugg:'suggestions', invite:'invitation', recommend:'recommendation', inquiry:'questions'};
+var YUAN = {
+what:[
+{t:'it will take place at {place} on {time}', n:'<b>第 1 点 · 时间地点。</b>at 后填地点（校内小地方用 at，大城市用 in），on 后填时间；讲静态位置时换成 it is located at / in…。'},
+{t:'our {people} will be there to give you all the help and guidance you need', n:'<b>第 2 点 · 出席人员。</b>按活动填：老师 teachers、志愿者 volunteers、组织者 organizers；不填出席人员时这句就是 Our team will be there…。'},
+{t:'it is better to be properly dressed for the occasion', n:'<b>第 3 点 · 着装。</b>properly 可换 warmly（冬天户外）/ plainly（支教、劳动），按场合三选一；题目没提着装就删这句，换一条细节。'}
+],
+why:[
+{t:'it has an official award from the authority', n:'<b>第 1 点 · 权威。</b>it 指你推荐的东西；award 可换 qualification / recognition，三选一。推长城、故宫这类文化遗产，换升级句：It has been listed as a World Cultural Heritage site by the United Nations. 没有官方背书就把群众句提到第 1 点。'},
+{t:'it is very popular with {crowd}', n:'<b>第 2 点 · 群众。</b>popular with 后面接人群，随题换（students / consumers / citizens…）；讲关注度时换关注版：it has drawn a lot of attention from…，from 后同样接人群。'},
+{t:'as for me, I am truly attracted by {item}', n:'<b>第 3 点 · 个人（事物版）。</b>by 后填推荐对象；推荐的是活动时换活动版：As for me, I really enjoy doing…, and I believe you will enjoy it too. 理由顺序固定：权威 → 群众 → 个人，别打乱。'}
+],
+how:[
+{t:'the first step is to look at {topic} in the right way and form a correct view of it', n:'<b>第 1 点 · 端正认识。</b>look at 后填主题；新句短、好背，整句照抄别改写。'},
+{t:'you could learn from useful experience shared by others on the Internet, whether from China or abroad, from the past or the present', n:'<b>第 2 点 · 找经验。</b>新句已去掉知乎（那是 Monkey 最显眼的标记）；相关 / 先进 / 国际 / 历史的意思揉在后半句 whether… 里，整句照抄。'},
+{t:'make a practical plan, and then carry it out step by step without delay', n:'<b>第 3 点 · 定计划。</b>plan 前加领域词更像自己的：study plan / training plan；新句是祈使句，短块好背。'}
+],
+mix:[
+{t:'{item} has drawn a lot of attention from {crowd}', n:'<b>第 1 点 · 群众（关注版）。</b>填推荐的东西和人群；from 后接人群，随题换。'},
+{t:'as for me, I really enjoy discussing {topic}, and I believe you will enjoy it too', n:'<b>第 2 点 · 个人（活动版）。</b>discussing 后填主题；这是活动版的新句，事物版是 As for me, I am truly attracted by it。'},
+{t:'it will take place at {place} on {time}, and our {people} will be there to give you all the help and guidance you need', n:'<b>第 3 点 · 活动安排。</b>是什么的句子用 and 拼进第三点：前半填时间、地点，后半填出席人员（可换 teachers / volunteers）。'}
+]
+};
+var TAILS = {
+no:[
+{t:'I hope the information above will be of some help to you.', n:'<b>尾段 · 不用回信。</b>正文是给建议的题，把 information 换成 suggestions（加 s）；information 不可数，永远不加 s。'},
+{t:'If you have any other questions, please do not hesitate to contact me.', n:'<b>尾段 · 留联系。</b>固定收尾照抄；通知类最好再加一句下一步：去哪、找谁、截止哪天，写死一个。'}
+],
+yes:[
+{t:'I hope you will think carefully about my {tailword}, and I am looking forward to hearing from you soon.', n:'<b>尾段 · 要回信。</b>下划线的词按目的自动换：邀请 invitation、推荐 recommendation、给信息 questions；新句一句说完，短、好背。'}
+]
+};
+var plainText = '';
+function build(){
+var type = document.getElementById('b-type').value;
+var pkey = document.getElementById('b-purpose').value;
+var purpose = PURPOSE[pkey];
+curTailword = TAILWORD[pkey];
+var S = [], p = 0;
+if(type === 'notice'){
+S.push({t:'Notice', n:'<b>标题。</b>Notice 单独一行居中；通知没有 Dear，也不写 Yours truly。', p:p}); p++;
+S.push({t:'This notice is to ' + purpose.t + '.', n:purpose.n, p:p});
+} else {
+S.push({t:'Dear {recip},', n:'<b>抬头。</b>收信人每个词首字母大写，末尾加逗号；不知道具体名字就写 Dear Sir or Madam,。', p:p}); p++;
+S.push({t:'I am writing this letter to ' + purpose.t + '.', n:purpose.n, p:p});
+}
+p++;
+S.push({t:'As for {topic}, here are a few points I would like to share with you.', n:'<b>主体 · 骨架开头。</b>整句照背别改；As for 后必须接名词（就是主题）。', p:p});
+var conn = ['First of all, ', "What's more, ", 'In addition, '];
+YUAN[document.getElementById('b-yuan').value].forEach(function(pt, i){
+S.push({t:conn[i] + pt.t + '.', n:pt.n, p:p});
+});
+S.push({t:'Please see the attachment for more details.', n:'<b>主体 · 附件句。</b>只有你给对方细节时才用；反过来向对方要细节（问询类题）就整句删掉，方向别反。', p:p});
+p++;
+TAILS[document.getElementById('b-tail').value].forEach(function(s){ S.push({t:s.t, n:s.n, p:p});});
+p++;
+if(type === 'notice'){
+S.push({t:'{org}', n:'<b>落款。</b>右下角写发通知的单位，不署个人名。', p:p}); p++;
+S.push({t:'{date}', n:'<b>落款 · 日期。</b>写在单位下面，照题干给的日期填，月份用英文全称（如 June）。', p:p});
+} else {
+S.push({t:'Yours truly,', n:'<b>落款。</b>Yours 只有 Y 大写，后跟逗号。', p:p}); p++;
+S.push({t:'{sign}', n:'<b>落款 · 署名。</b>题干指定谁签就签谁；没指定，默认写 Li Ming。', p:p});
+}
+var html = '';
+S.forEach(function(s, i){
+var bp = (i > 0 && s.p!== S[i-1].p)? ' bp': '';
+html += '<div class="bs' + bp + '"><span class="bt">' + renderHTML(s.t) + '</span><span class="bn">' + s.n + '</span></div>';
+});
+var preview = document.getElementById('preview');
+preview.innerHTML = html;
+preview.querySelectorAll('.bt').forEach(tokenizeEn);
+var paras = [], cur = [], lastp = -1;
+S.forEach(function(s){
+if(s.p!== lastp){ if(cur.length) paras.push(cur.join(' ')); cur = []; lastp = s.p;}
+cur.push(renderText(s.t));
+});
+if(cur.length) paras.push(cur.join(' '));
+plainText = paras.join('\n\n');
+}
+['b-type','b-purpose','b-yuan','b-tail'].forEach(function(id){ document.getElementById(id).addEventListener('change', build);});
+Object.keys(FIELDS).forEach(function(k){
+var f = FIELDS[k];
+if(f.id) document.getElementById(f.id).addEventListener('input', build);
+});
+build();
+document.getElementById('b-copy').addEventListener('click', function(){
+if(!navigator.clipboard) return;
+navigator.clipboard.writeText(plainText).then(function(){
+var d = document.getElementById('b-done'); d.textContent = '已复制，去粘贴练习吧';
+setTimeout(function(){ d.textContent = '';}, 2000);
+});
+});
 })();
 </script>
 </body>
